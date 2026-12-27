@@ -1,15 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --zunooo-gold: #C6A66B;
-  --zunooo-ivory: #F5F1E8;
-  --background: #F5F1E8;
-  --foreground: #C6A66B;
+  --zunooo-blue: #087BFF;
+  --zunooo-purple: #922BFF;
+  --zunooo-magenta: #E000D8;
+  --zunooo-bg: #F4F6FF;
+  --zunooo-bg-alt: #F7F3FF;
+  --zunooo-ink: #1A3B7A;
+  --background: #F4F6FF;
+  --foreground: #1A3B7A;
 }
 
 @theme inline {
-  --color-gold: #C6A66B;
-  --color-ivory: #F5F1E8;
+  --color-electric-blue: #087BFF;
+  --color-neon-purple: #922BFF;
+  --color-magenta: #E000D8;
+  --color-surface: #F4F6FF;
+  --color-surface-lavender: #F7F3FF;
+  --color-ink: #1A3B7A;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -21,8 +29,8 @@ html {
 }
 
 body {
-  background-color: #F5F1E8;
-  color: #C6A66B;
+  background-color: #F4F6FF;
+  color: #1A3B7A;
   font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -32,29 +40,30 @@ h1, h2, h3, h4, .font-display {
   font-family: "Playfair Display", ui-serif, Georgia, serif;
 }
 
-/* Approved palette selection highlight */
 ::selection {
-  background-color: #C6A66B;
-  color: #F5F1E8;
+  background-color: #922BFF;
+  color: #FFFFFF;
 }
 
-/* Custom scrollbar strictly in Warm Gold and Ivory */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #F5F1E8;
+  background: #F4F6FF;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #C6A66B;
+  background: linear-gradient(180deg, #087BFF, #922BFF);
   border-radius: 9999px;
-  border: 2px solid #F5F1E8;
+  border: 2px solid #F4F6FF;
 }
 
-/* Subtle gold keyframe shimmer for interactive surfaces */
-@keyframes goldPulse {
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #922BFF, #E000D8);
+}
+
+@keyframes brandPulse {
   0%, 100% {
     opacity: 0.45;
     transform: scale(1);

@@ -127,32 +127,32 @@ export function DemoEnquiryForm() {
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.4 }}
-        className="rounded-3xl border-2 border-[#C6A66B] bg-[#F5F1E8] p-8 text-center text-[#C6A66B] sm:p-10"
+        className="rounded-3xl border-2 border-[#922BFF]/50 bg-white p-8 text-center text-[#1A3B7A] shadow-sm sm:p-10"
         role="status"
         aria-live="polite"
       >
-        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full border border-[#C6A66B] bg-[#C6A66B] text-[#F5F1E8]">
+        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#087BFF] via-[#922BFF] to-[#E000D8] text-white">
           <CheckCircle2 className="h-8 w-8" aria-hidden="true" />
         </div>
 
-        <h2 className="font-display mt-6 text-3xl font-semibold text-[#C6A66B]">
+        <h2 className="font-display mt-6 text-3xl font-semibold text-[#087BFF]">
           Free Demo Request Received
         </h2>
 
-        <p className="mx-auto mt-3 max-w-lg text-base leading-relaxed text-[#C6A66B]">
+        <p className="mx-auto mt-3 max-w-lg text-base leading-relaxed text-[#1A3B7A]">
           Thank you, <span className="font-semibold">{receipt.studentName}</span>. Your
           enquiry for the{" "}
-          <span className="font-semibold">{receipt.program} Master Program</span>{" "}
+          <span className="font-semibold text-[#922BFF]">{receipt.program}</span>{" "}
           ({receipt.preferredTime}) has been logged for confirmation by the ZUNOOO
           admissions desk.
         </p>
 
-        <div className="mx-auto mt-6 inline-flex items-center gap-2 rounded-full border border-[#C6A66B] bg-[#C6A66B]/12 px-5 py-2 text-sm font-semibold">
+        <div className="mx-auto mt-6 inline-flex items-center gap-2 rounded-full border border-[#E000D8]/45 bg-[#E000D8]/8 px-5 py-2 text-sm font-semibold text-[#E000D8]">
           <Sparkles className="h-4 w-4" aria-hidden="true" />
           <span>Enquiry Reference: {receipt.referenceId}</span>
         </div>
 
-        <p className="mt-5 text-xs text-[#C6A66B]">
+        <p className="mt-5 text-xs text-[#1A3B7A]">
           Final demo slot timing will be confirmed directly by ZUNOOO. No account was
           created.
         </p>
@@ -174,20 +174,20 @@ export function DemoEnquiryForm() {
   }
 
   const inputClass =
-    "w-full rounded-xl border border-[#C6A66B]/60 bg-[#F5F1E8] px-4 py-3 text-sm font-medium text-[#C6A66B] placeholder:text-[#C6A66B]/60 transition-colors focus:border-[#C6A66B] focus:outline-none focus:ring-2 focus:ring-[#C6A66B]/40";
-  const labelClass = "mb-1.5 block text-sm font-semibold text-[#C6A66B]";
+    "w-full rounded-xl border border-[#087BFF]/35 bg-[#F4F6FF]/60 px-4 py-3 text-sm font-medium text-[#1A3B7A] placeholder:text-[#1A3B7A]/50 transition-colors focus:border-[#922BFF] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#922BFF]/30";
+  const labelClass = "mb-1.5 block text-sm font-semibold text-[#1A3B7A]";
 
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="space-y-6 rounded-3xl border border-[#C6A66B]/55 bg-[#F5F1E8] p-6 sm:p-8 lg:p-10"
+      className="space-y-6 rounded-3xl border border-[#922BFF]/30 bg-white p-6 shadow-[0_14px_36px_-18px_rgba(146,43,255,0.22)] sm:p-8 lg:p-10"
     >
-      <div className="border-b border-[#C6A66B]/25 pb-5">
-        <h2 className="font-display text-2xl font-semibold text-[#C6A66B] sm:text-3xl">
+      <div className="border-b border-[#922BFF]/20 pb-5">
+        <h2 className="font-display text-2xl font-semibold text-[#087BFF] sm:text-3xl">
           Request Your Free Demo Class
         </h2>
-        <p className="mt-1.5 text-sm text-[#C6A66B]">
+        <p className="mt-1.5 text-sm text-[#1A3B7A]">
           Fields marked with * are required. Preferred time slots are subject to
           confirmation by ZUNOOO.
         </p>
@@ -196,7 +196,7 @@ export function DemoEnquiryForm() {
       {serverError && (
         <div
           role="alert"
-          className="flex items-start gap-3 rounded-2xl border border-dashed border-[#C6A66B] bg-[#C6A66B]/14 p-4 text-sm font-medium text-[#C6A66B]"
+          className="flex items-start gap-3 rounded-2xl border border-dashed border-[#E000D8] bg-[#E000D8]/8 p-4 text-sm font-medium text-[#E000D8]"
         >
           <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
           <span>{serverError}</span>
@@ -267,7 +267,7 @@ export function DemoEnquiryForm() {
           <div className="flex gap-2">
             <select
               aria-label="Country dialing code"
-              className="w-32 shrink-0 rounded-xl border border-[#C6A66B]/60 bg-[#F5F1E8] px-3 py-3 text-sm font-medium text-[#C6A66B] focus:border-[#C6A66B] focus:outline-none focus:ring-2 focus:ring-[#C6A66B]/40"
+              className="w-32 shrink-0 rounded-xl border border-[#087BFF]/35 bg-[#F4F6FF]/60 px-3 py-3 text-sm font-medium text-[#1A3B7A] focus:border-[#922BFF] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#922BFF]/30"
               {...register("countryCode")}
             >
               {COUNTRY_CODES.map((c) => (
@@ -346,7 +346,7 @@ export function DemoEnquiryForm() {
           >
             {DEMO_PROGRAMS.map((prog) => (
               <option key={prog} value={prog}>
-                {prog} Master Program
+                {prog}
               </option>
             ))}
           </select>
@@ -418,11 +418,11 @@ export function DemoEnquiryForm() {
       </div>
 
       {/* Privacy & Consent Notice */}
-      <div className="rounded-2xl border border-[#C6A66B]/40 bg-[#C6A66B]/8 p-4">
-        <label className="flex cursor-pointer items-start gap-3 text-sm text-[#C6A66B]">
+      <div className="rounded-2xl border border-[#922BFF]/25 bg-[#F7F3FF] p-4">
+        <label className="flex cursor-pointer items-start gap-3 text-sm text-[#1A3B7A]">
           <input
             type="checkbox"
-            className="mt-1 h-4 w-4 shrink-0 accent-[#C6A66B]"
+            className="mt-1 h-4 w-4 shrink-0 accent-[#922BFF]"
             {...register("consent")}
           />
           <span>
@@ -432,7 +432,7 @@ export function DemoEnquiryForm() {
     href="/privacy-policy"
     target="_blank"
     rel="noopener noreferrer"
-    className="font-semibold underline underline-offset-2 hover:opacity-70"
+    className="font-semibold text-[#922BFF] underline underline-offset-2 hover:text-[#E000D8]"
   >
     Privacy Policy
   </a>
@@ -443,7 +443,7 @@ export function DemoEnquiryForm() {
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
-        <p className="text-xs text-[#C6A66B]">
+        <p className="text-xs text-[#1A3B7A]">
           Need general information instead? Email or message us on the Contact page.
         </p>
         <Button
@@ -466,7 +466,7 @@ function FieldError({ message }: { message?: string }) {
   return (
     <p
       role="alert"
-      className="mt-1.5 flex items-center gap-1.5 text-xs font-semibold text-[#C6A66B]"
+      className="mt-1.5 flex items-center gap-1.5 text-xs font-semibold text-[#E000D8]"
     >
       <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
       <span>{message}</span>

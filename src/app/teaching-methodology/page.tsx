@@ -16,7 +16,7 @@ export default function TeachingMethodologyPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="border-b border-[#C6A66B]/30 bg-[#F5F1E8] py-14 sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-[#F4F6FF] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <RevealSection className="space-y-5 lg:col-span-6">
             <SectionHeading
@@ -38,6 +38,7 @@ export default function TeachingMethodologyPage() {
               alt="Teaching methodology illustration featuring sheet music, metronome, and learning milestones"
               aspectClass="aspect-[3/2]"
               ambient
+              frameVariant="purple"
               badge="8-Stage Process"
             />
           </div>
@@ -45,35 +46,46 @@ export default function TeachingMethodologyPage() {
       </section>
 
       {/* 8-Step Learning Journey Timeline */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-22">
+      <section className="bg-[#F4F6FF] py-16 sm:py-22">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <RevealSection>
             <SectionHeading
               eyebrow="Step-by-Step Sequence"
               title="From Initial Assessment to Final Evaluation"
+              tone="purple"
               align="center"
             />
           </RevealSection>
 
-          <div className="relative mt-12 space-y-6 before:absolute before:top-4 before:bottom-4 before:left-6 before:w-0.5 before:bg-[#C6A66B]/35 sm:before:left-8">
+          <div className="relative mt-12 space-y-6 before:absolute before:top-4 before:bottom-4 before:left-6 before:w-0.5 before:bg-gradient-to-b before:from-[#087BFF]/45 before:via-[#922BFF]/45 before:to-[#E000D8]/45 sm:before:left-8">
             {METHODOLOGY_STEPS.map((item, idx) => (
               <RevealSection
                 key={item.step}
                 delay={idx * 0.05}
                 className="relative flex gap-5 sm:gap-7"
               >
-                <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-[#C6A66B] bg-[#F5F1E8] font-display text-lg font-bold text-[#C6A66B] sm:h-16 sm:w-16 sm:text-xl">
+                <div
+                  className={`relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 bg-white font-display text-lg font-bold sm:h-16 sm:w-16 sm:text-xl ${
+                    idx % 2 === 0
+                      ? "border-[#087BFF] text-[#087BFF]"
+                      : "border-[#922BFF] text-[#922BFF]"
+                  }`}
+                >
                   {item.step}
                 </div>
 
-                <div className="flex-1 rounded-3xl border border-[#C6A66B]/45 bg-[#C6A66B]/6 p-5 sm:p-6">
-                  <span className="inline-block rounded-full border border-[#C6A66B]/40 bg-[#F5F1E8] px-3 py-0.5 text-xs font-semibold tracking-wider text-[#C6A66B] uppercase">
+                <div className="flex-1 rounded-3xl border border-[#922BFF]/25 bg-white p-5 sm:p-6">
+                  <span className="inline-block rounded-full border border-[#E000D8]/35 bg-[#E000D8]/8 px-3 py-0.5 text-xs font-semibold tracking-wider text-[#E000D8] uppercase">
                     {item.focus}
                   </span>
-                  <h2 className="font-display mt-2.5 text-xl font-semibold text-[#C6A66B] sm:text-2xl">
+                  <h2
+                    className={`font-display mt-2.5 text-xl font-semibold sm:text-2xl ${
+                      idx % 2 === 0 ? "text-[#087BFF]" : "text-[#922BFF]"
+                    }`}
+                  >
                     {item.title}
                   </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-[#C6A66B] sm:text-base">
+                  <p className="mt-2 text-sm leading-relaxed text-[#1A3B7A] sm:text-base">
                     {item.description}
                   </p>
                 </div>
@@ -84,14 +96,14 @@ export default function TeachingMethodologyPage() {
       </section>
 
       {/* Assessment Areas */}
-      <section className="border-t border-[#C6A66B]/30 bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-20">
+      <section className="border-t border-[#922BFF]/20 bg-[#F7F3FF] py-16 text-[#1A3B7A] sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection>
             <SectionHeading
               eyebrow="Holistic Evaluation"
               title="Eight Core Assessment Areas"
               subtitle="Progress tracking looks beyond rote piece memorization to evaluate well-rounded musicianship."
-              tone="ivory-on-gold"
+              tone="blue"
               align="center"
             />
           </RevealSection>
@@ -101,10 +113,16 @@ export default function TeachingMethodologyPage() {
               <RevealSection
                 key={item.area}
                 delay={idx * 0.05}
-                className="rounded-2xl border border-[#F5F1E8]/45 bg-[#F5F1E8] p-5 text-[#C6A66B]"
+                className={`rounded-2xl border bg-white p-5 text-[#1A3B7A] ${
+                  idx % 2 === 0 ? "border-[#087BFF]/35" : "border-[#922BFF]/35"
+                }`}
               >
-                <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
-                <h3 className="font-display mt-3 text-lg font-semibold">
+                <CheckCircle2 className="h-5 w-5 text-[#E000D8]" aria-hidden="true" />
+                <h3
+                  className={`font-display mt-3 text-lg font-semibold ${
+                    idx % 2 === 0 ? "text-[#087BFF]" : "text-[#922BFF]"
+                  }`}
+                >
                   {item.area}
                 </h3>
                 <p className="mt-1.5 text-sm leading-relaxed">{item.detail}</p>
@@ -113,7 +131,7 @@ export default function TeachingMethodologyPage() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button href="/free-demo" variant="inverse" size="lg" showArrow>
+            <Button href="/free-demo" variant="primary" size="lg" showArrow>
               Schedule Your Free Demo Session
             </Button>
           </div>

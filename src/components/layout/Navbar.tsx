@@ -84,22 +84,22 @@ export function Navbar() {
           : "-translate-y-full opacity-0 pointer-events-none"
           } ${
           scrolled
-          ? "border-[#C6A66B] bg-[#F5F1E8]/95 backdrop-blur-md"
-          : "border-[#C6A66B]/40 bg-[#F5F1E8]"
+          ? "border-[#922BFF]/40 bg-[#F4F6FF]/95 backdrop-blur-md shadow-[0_6px_24px_-12px_rgba(146,43,255,0.28)]"
+          : "border-[#087BFF]/25 bg-[#F4F6FF]"
           }`}
           >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
           {/* ZUNOOO Logo Left */}
 <Link
   href="/"
-  className="group flex shrink-0 items-center gap-2.5 rounded-xl py-1 pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]"
+  className="group flex shrink-0 items-center gap-2.5 rounded-xl py-1 pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#922BFF]"
 >
   <motion.div
     whileHover={
       prefersReduced ? undefined : { rotate: [-4, 4, 0], scale: 1.06 }
     }
     transition={{ duration: 0.4 }}
-    className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full sm:h-16 sm:w-16"
+    className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-[#922BFF]/40 sm:h-16 sm:w-16"
   >
     <Image
       src="/logo/logo.jpeg"
@@ -112,10 +112,10 @@ export function Navbar() {
   </motion.div>
 
   <div className="flex flex-col">
-    <span className="font-display text-xl leading-none font-bold tracking-[0.16em] text-[#C6A66B] sm:text-2xl">
+    <span className="font-display bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8] bg-clip-text text-xl leading-none font-bold tracking-[0.16em] text-transparent sm:text-2xl">
       ZUNOOO
     </span>
-    <span className="text-[10px] font-medium tracking-[0.22em] text-[#C6A66B] uppercase">
+    <span className="text-[10px] font-medium tracking-[0.22em] text-[#922BFF] uppercase">
       Music Academy
     </span>
   </div>
@@ -137,7 +137,7 @@ export function Navbar() {
                   <div
                     key={item.href}
                     ref={dropdownRef}
-                    className="relative flex items-center"
+                    className="relative flex items-center pb-2 -mb-2"
                     onMouseEnter={() => setDropdownOpen(true)}
                     onMouseLeave={() => setDropdownOpen(false)}
                   >
@@ -146,15 +146,15 @@ export function Navbar() {
                         href={item.href}
                         className={`relative px-1.5 py-2 text-[13px] font-medium whitespace-nowrap transition-colors xl:px-2 xl:text-sm ${
                           isActive
-                            ? "font-semibold text-[#C6A66B]"
-                            : "text-[#C6A66B] hover:opacity-80"
-                        } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]`}
+                            ? "font-semibold text-[#922BFF]"
+                            : "text-[#1A3B7A] hover:text-[#922BFF]"
+                        } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087BFF]`}
                       >
                         {item.label}
                         {isActive && (
                           <motion.span
                             layoutId="nav-active-underline"
-                            className="absolute right-1.5 bottom-0.5 left-1.5 h-0.5 rounded-full bg-[#C6A66B]"
+                            className="absolute right-1.5 bottom-0.5 left-1.5 h-0.5 rounded-full bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8]"
                           />
                         )}
                       </Link>
@@ -163,8 +163,8 @@ export function Navbar() {
                         aria-expanded={dropdownOpen}
                         aria-haspopup="true"
                         aria-label="Toggle Programs submenu"
-                        onClick={() => setDropdownOpen((o) => !o)}
-                        className="cursor-pointer rounded-md p-1 text-[#C6A66B] hover:bg-[#C6A66B]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]"
+                        onClick={() => setDropdownOpen(true)}
+                        className="cursor-pointer rounded-md p-1 text-[#922BFF] hover:bg-[#922BFF]/10 hover:text-[#E000D8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#922BFF]"
                       >
                         <motion.span
                           animate={{ rotate: dropdownOpen ? 180 : 0 }}
@@ -187,11 +187,10 @@ export function Navbar() {
                           animate={{ opacity: 1, y: 0, scale: 1 }}
                           exit={{ opacity: 0, y: 6, scale: 0.98 }}
                           transition={{ duration: 0.2, ease: "easeOut" }}
-                          className="absolute top-full left-0 z-50 mt-1.5 w-72 overflow-hidden rounded-2xl border border-[#C6A66B] bg-[#F5F1E8] p-2 shadow-[0_14px_34px_-12px_rgba(198,166,107,0.45)]"
-                        >
+                         className="absolute top-full left-0 z-50 w-72 overflow-hidden rounded-2xl border border-[#922BFF]/40 bg-white p-2 shadow-[0_14px_34px_-12px_rgba(146,43,255,0.32)]">
                           <Link
                             href="/programs"
-                            className="mb-1.5 block rounded-xl border border-[#C6A66B]/30 bg-[#C6A66B]/10 px-3.5 py-2.5 text-xs font-semibold tracking-wider text-[#C6A66B] uppercase transition-colors hover:bg-[#C6A66B] hover:text-[#F5F1E8]"
+                            className="mb-1.5 block rounded-xl border border-[#922BFF]/25 bg-gradient-to-r from-[#087BFF]/10 to-[#922BFF]/10 px-3.5 py-2.5 text-xs font-semibold tracking-wider text-[#922BFF] uppercase transition-colors hover:from-[#087BFF] hover:to-[#922BFF] hover:text-white"
                           >
                             View All Five Programs →
                           </Link>
@@ -204,8 +203,8 @@ export function Navbar() {
                                     href={prog.href}
                                     className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition-all ${
                                       progActive
-                                        ? "bg-[#C6A66B] text-[#F5F1E8]"
-                                        : "text-[#C6A66B] hover:translate-x-1 hover:bg-[#C6A66B]/12"
+                                        ? "bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white"
+                                        : "text-[#1A3B7A] hover:translate-x-1 hover:bg-[#922BFF]/10 hover:text-[#922BFF]"
                                     }`}
                                   >
                                     {prog.label}
@@ -227,15 +226,15 @@ export function Navbar() {
                   href={item.href}
                   className={`relative px-1.5 py-2 text-[13px] font-medium whitespace-nowrap transition-colors xl:px-2 xl:text-sm ${
                     isActive
-                      ? "font-semibold text-[#C6A66B]"
-                      : "text-[#C6A66B] hover:opacity-80"
-                  } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]`}
+                      ? "font-semibold text-[#922BFF]"
+                      : "text-[#1A3B7A] hover:text-[#087BFF]"
+                  } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087BFF]`}
                 >
                   {item.label}
                   {isActive && (
                     <motion.span
                       layoutId="nav-active-underline"
-                      className="absolute right-1.5 bottom-0.5 left-1.5 h-0.5 rounded-full bg-[#C6A66B]"
+                      className="absolute right-1.5 bottom-0.5 left-1.5 h-0.5 rounded-full bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8]"
                     />
                   )}
                 </Link>
@@ -262,7 +261,7 @@ export function Navbar() {
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
               aria-expanded={mobileOpen}
-              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#C6A66B] bg-[#F5F1E8] text-[#C6A66B] transition-colors hover:bg-[#C6A66B] hover:text-[#F5F1E8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B] lg:hidden"
+              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#922BFF]/60 bg-white text-[#922BFF] transition-colors hover:bg-gradient-to-r hover:from-[#087BFF] hover:to-[#922BFF] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#922BFF] lg:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>

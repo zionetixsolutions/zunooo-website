@@ -20,12 +20,13 @@ interface AnimatedImageProps {
   tilt?: boolean;
   priority?: boolean;
   badge?: string;
-  frameVariant?: "gold" | "ivory";
+  frameVariant?: "blue" | "purple" | "gold" | "ivory";
 }
 
 /**
  * Animated image frame with viewport reveal, optional slow ambient Ken Burns motion,
- * hover zoom, pointer micro-tilt, and animated corner brackets in Warm Gold / Ivory.
+ * hover zoom, pointer micro-tilt, and animated corner brackets in Electric Blue,
+ * Neon Purple, and Magenta.
  */
 export function AnimatedImage({
   src,
@@ -37,7 +38,7 @@ export function AnimatedImage({
   tilt = true,
   priority = false,
   badge,
-  frameVariant = "gold",
+  frameVariant = "blue",
 }: AnimatedImageProps) {
   const prefersReduced = useReducedMotion();
   const mouseX = useMotionValue(0);
@@ -62,7 +63,9 @@ export function AnimatedImage({
   };
 
   const borderColor =
-    frameVariant === "gold" ? "border-[#C6A66B]" : "border-[#F5F1E8]";
+    frameVariant === "purple" ? "border-[#922BFF]/55" : "border-[#087BFF]/55";
+  const bracketColor =
+    frameVariant === "purple" ? "border-[#E000D8]" : "border-[#922BFF]";
 
   return (
     <motion.div
@@ -82,7 +85,7 @@ export function AnimatedImage({
       }
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className={`group relative overflow-hidden rounded-2xl border ${borderColor} bg-[#F5F1E8] ${aspectClass} ${className}`}
+      className={`group relative overflow-hidden rounded-2xl border ${borderColor} bg-[#F4F6FF] ${aspectClass} ${className}`}
     >
       {/* Animated image scale & optional gentle ambient float */}
       <motion.div
@@ -122,26 +125,26 @@ export function AnimatedImage({
         </motion.div>
       </motion.div>
 
-      {/* Subtle Warm Gold light sheen sweeping across image on hover */}
+      {/* Subtle light sheen sweeping across image on hover */}
       {!prefersReduced && (
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-[#F5F1E8]/25 to-transparent transition-transform duration-1000 ease-out group-hover:translate-x-full"
+          className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-[#F4F6FF]/25 to-transparent transition-transform duration-1000 ease-out group-hover:translate-x-full"
         />
       )}
 
-      {/* Animated Warm Gold / Ivory inner corner brackets */}
+      {/* Animated secondary accent inner corner brackets */}
       <span
         aria-hidden="true"
-        className={`pointer-events-none absolute top-3 left-3 h-5 w-5 border-t-2 border-l-2 ${borderColor} opacity-80 transition-all duration-300 group-hover:top-2.5 group-hover:left-2.5 group-hover:h-7 group-hover:w-7`}
+        className={`pointer-events-none absolute top-3 left-3 h-5 w-5 border-t-2 border-l-2 ${bracketColor} opacity-85 transition-all duration-300 group-hover:top-2.5 group-hover:left-2.5 group-hover:h-7 group-hover:w-7`}
       />
       <span
         aria-hidden="true"
-        className={`pointer-events-none absolute right-3 bottom-3 h-5 w-5 border-r-2 border-b-2 ${borderColor} opacity-80 transition-all duration-300 group-hover:right-2.5 group-hover:bottom-2.5 group-hover:h-7 group-hover:w-7`}
+        className={`pointer-events-none absolute right-3 bottom-3 h-5 w-5 border-r-2 border-b-2 ${bracketColor} opacity-85 transition-all duration-300 group-hover:right-2.5 group-hover:bottom-2.5 group-hover:h-7 group-hover:w-7`}
       />
 
       {badge && (
-        <span className="absolute bottom-3 left-3 rounded-full border border-[#F5F1E8]/60 bg-[#C6A66B] px-3.5 py-1 text-xs font-medium tracking-wider text-[#F5F1E8] uppercase shadow-sm">
+        <span className="absolute bottom-3 left-3 rounded-full border border-white/70 bg-gradient-to-r from-[#087BFF] to-[#922BFF] px-3.5 py-1 text-xs font-medium tracking-wider text-white uppercase shadow-sm">
           {badge}
         </span>
       )}

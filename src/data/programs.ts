@@ -32,13 +32,13 @@ export interface ProgramData {
 export const PROGRAMS: ProgramData[] = [
   {
     slug: "piano",
-    name: "Piano Master Program",
+    name: "Piano Program",
     shortName: "Piano",
     tagline: "Discover the Art of Piano. Develop the Skills of a Musician.",
     summary:
       "Structured classical and contemporary piano training covering notation, scales, harmony, expressive phrasing, and graded exam preparation.",
     introduction:
-      "The Piano Master Program guides learners from foundational posture and key familiarity through confident musicianship. Students build fluent sight-reading, theoretical understanding, and expressive stage command at an individualized pace.",
+      "The Piano Program guides learners from foundational posture and key familiarity through confident musicianship. Students build fluent sight-reading, theoretical understanding, and expressive stage command at an individualized pace.",
     whoCanJoin:
       "Designed for children, teenagers, and adults across beginner, intermediate, and advancing levels. Learning pathways are tailored after an initial assessment.",
     image: "/images/program-piano.jpg",
@@ -140,7 +140,7 @@ export const PROGRAMS: ProgramData[] = [
     ],
     faqs: [
       {
-        question: "Do I need an acoustic piano to begin the Piano Master Program?",
+        question: "Do I need an acoustic piano to begin the Piano Program?",
         answer:
           "An 88-key weighted digital piano with a sustain pedal is suitable for starting and intermediate study, while acoustic pianos offer ideal hammer response for advanced grades.",
       },
@@ -158,13 +158,13 @@ export const PROGRAMS: ProgramData[] = [
   },
   {
     slug: "guitar",
-    name: "Guitar Master Program",
+    name: "Guitar Program",
     shortName: "Guitar",
     tagline: "From Your First Chord to Confident Guitar Performance.",
     summary:
       "Comprehensive fretboard mastery combining chord fluency, rhythmic strumming, music theory, lead techniques, and diverse musical styles.",
     introduction:
-      "The Guitar Master Program takes learners systematically from foundational fretwork and clean chord transitions to expressive lead playing and full-song performance across genres.",
+      "The Guitar Program takes learners systematically from foundational fretwork and clean chord transitions to expressive lead playing and full-song performance across genres.",
     whoCanJoin:
       "Open to children, teenagers, and adults — whether picking up a guitar for the first time or refining intermediate technique and theory.",
     image: "/images/program-guitar.jpg",
@@ -284,18 +284,17 @@ export const PROGRAMS: ProgramData[] = [
   },
   {
     slug: "drums",
-    name: "Drums Master Program",
+    name: "Drums Program",
     shortName: "Drums",
     tagline: "Build Rhythm. Develop Precision. Become a Confident Drummer.",
     summary:
       "Precision drumming curriculum focused on rudiments, limb independence, groove vocabulary, fills, and live band performance.",
     introduction:
-      "The Drums Master Program develops rock-solid internal timing, balanced stick control, and four-limb coordination so learners can anchor contemporary styles and graded exam pieces with confidence.",
+      "The Drums Program develops rock-solid internal timing, balanced stick control, and four-limb coordination so learners can anchor contemporary styles and graded exam pieces with confidence.",
     whoCanJoin:
       "Suitable for children, teenagers, and adults — from first-time rhythm learners starting on a practice pad to advancing kit players.",
     image: "/images/program-drums.svg",
-    imageAlt:
-      "Acoustic drum kit illustration in Warm Gold and Ivory editorial linework",
+    imageAlt: "Acoustic drum kit illustration in Royal Blue and Violet editorial linework",
     examPrepared: true,
     examNote:
       "Includes optional preparation pathways for Trinity College London and Rockschool (RSL Awards) drum grade examinations.",
@@ -411,13 +410,13 @@ export const PROGRAMS: ProgramData[] = [
   },
   {
     slug: "keyboard",
-    name: "Keyboard Master Program",
+    name: "Keyboard Program",
     shortName: "Keyboard",
     tagline: "Explore Music, Creativity and Technology Through Keyboard.",
     summary:
       "Versatile keyboard mastery blending notation, chords, two-hand coordination, rhythm accompaniment features, and creative arrangement.",
     introduction:
-      "The Keyboard Master Program empowers learners to read music, harmonize melodies, and harness modern electronic keyboard voices, styles, and rhythm accompaniment for dynamic solo performances.",
+      "The Keyboard Program empowers learners to read music, harmonize melodies, and harness modern electronic keyboard voices, styles, and rhythm accompaniment for dynamic solo performances.",
     whoCanJoin:
       "Ideal for children, teens, and adult learners seeking an approachable, creative, and structured modern instrument pathway.",
     image: "/images/program-keyboard.jpg",
@@ -518,7 +517,7 @@ export const PROGRAMS: ProgramData[] = [
     ],
     faqs: [
       {
-        question: "How is the Keyboard Master Program different from Piano?",
+        question: "How is the Keyboard Program different from Piano?",
         answer:
           "Piano focuses deeply on grand-staff acoustic piano technique, classical/contemporary repertoire, and international piano grades, while Keyboard blends melody, chord-chart accompaniment, rhythm styles, and modern arrangement features.",
       },
@@ -536,14 +535,14 @@ export const PROGRAMS: ProgramData[] = [
   },
   {
     slug: "carnatic-vocal",
-    name: "Carnatic Vocal Master Program",
+    name: "Carnatic Vocal Program",
     shortName: "Carnatic Vocal",
     tagline:
       "Discover the Beauty of Carnatic Music. Build a Strong Classical Foundation.",
     summary:
       "Authentic 12-module Carnatic classical vocal curriculum progressing from Sarali Varisai and Alankaras through Varnams, Ragas, Kritis, and Manodharma.",
     introduction:
-      "Grounded in traditional South Indian classical pedagogy, the Carnatic Vocal Master Program nurtures pure Shruti alignment, swara precision, rhythmic Tala command, and soulful expressive rendering of classical compositions.",
+      "Grounded in traditional South Indian classical pedagogy, the Carnatic Vocal Program nurtures pure Shruti alignment, swara precision, rhythmic Tala command, and soulful expressive rendering of classical compositions.",
     whoCanJoin:
       "Open to children, teenagers, and adults with a sincere interest in South Indian classical vocal music — from complete beginners to advancing vocalists.",
     image: "/images/program-carnatic-vocal.jpg",

@@ -10,14 +10,14 @@ import { Button } from "@/components/common/Button";
 export const metadata: Metadata = {
   title: "Programs",
   description:
-    "Browse all five ZUNOOO Master Programs — Piano, Guitar, Drums, Keyboard, and Carnatic Vocal — and explore each detailed curriculum.",
+    "Browse all five ZUNOOO programs — Piano, Guitar, Drums, Keyboard, and Carnatic Vocal — and explore each detailed curriculum.",
 };
 
 const PROGRAMS_FAQS = [
   {
     question: "How do I choose between Piano and Keyboard?",
     answer:
-      "The Piano Master Program focuses on grand-staff classical and contemporary piano technique plus international graded piano exams. The Keyboard Master Program highlights melody playing, chord-chart accompaniment, rhythm styles, and creative arrangement.",
+      "The Piano Program focuses on grand-staff classical and contemporary piano technique plus international graded piano exams. The Keyboard Program highlights melody playing, chord-chart accompaniment, rhythm styles, and creative arrangement.",
   },
   {
     question: "Does ZUNOOO offer Western vocal training?",
@@ -35,13 +35,13 @@ export default function ProgramsListingPage() {
   return (
     <div>
       {/* Header */}
-      <section className="border-b border-[#C6A66B]/30 bg-[#F5F1E8] py-14 sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-[#F4F6FF] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="max-w-3xl">
             <SectionHeading
               as="h1"
               eyebrow="Five Dedicated Tracks"
-              title="ZUNOOO Music Master Programs"
+              title="ZUNOOO Music Programs"
               subtitle="Select any program below to view its full module-by-module curriculum, student learning outcomes, examination pathways, and program FAQs."
             />
           </RevealSection>
@@ -56,15 +56,15 @@ export default function ProgramsListingPage() {
       </section>
 
       {/* Beginner-to-Advanced Overview & International Exams Callout */}
-      <section className="bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-[#F7F3FF] py-16 text-[#1A3B7A] sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <RevealSection className="rounded-3xl border border-[#F5F1E8]/45 bg-[#F5F1E8] p-7 text-[#C6A66B] sm:p-8">
-            <Layers className="h-7 w-7" aria-hidden="true" />
-            <h2 className="font-display mt-4 text-2xl font-semibold sm:text-3xl">
+          <RevealSection className="rounded-3xl border border-[#087BFF]/35 bg-white p-7 text-[#1A3B7A] sm:p-8">
+            <Layers className="h-7 w-7 text-[#087BFF]" aria-hidden="true" />
+            <h2 className="font-display mt-4 text-2xl font-semibold text-[#087BFF] sm:text-3xl">
               From First Note to Confident Performance
             </h2>
             <p className="mt-3 text-sm leading-relaxed sm:text-base">
-              Each Master Program progresses methodically from fundamentals through
+              Each program progresses methodically from fundamentals through
               advanced technique and stage performance. Exact pacing and course
               duration are tailored to the learner&apos;s age, practice rhythm, and
               assessment milestones.
@@ -78,10 +78,10 @@ export default function ProgramsListingPage() {
 
           <RevealSection
             delay={0.08}
-            className="rounded-3xl border border-[#F5F1E8]/55 bg-[#F5F1E8]/12 p-7 text-[#F5F1E8] sm:p-8"
+            className="rounded-3xl border border-[#922BFF]/35 bg-white p-7 text-[#1A3B7A] sm:p-8"
           >
-            <Award className="h-7 w-7" aria-hidden="true" />
-            <h2 className="font-display mt-4 text-2xl font-semibold sm:text-3xl">
+            <Award className="h-7 w-7 text-[#E000D8]" aria-hidden="true" />
+            <h2 className="font-display mt-4 text-2xl font-semibold text-[#922BFF] sm:text-3xl">
               International Grade Exam Preparation
             </h2>
             <p className="mt-3 text-sm leading-relaxed sm:text-base">
@@ -93,7 +93,7 @@ export default function ProgramsListingPage() {
             <div className="mt-6">
               <Button
                 href="/international-exams"
-                variant="inverse"
+                variant="secondary"
                 size="md"
                 showArrow
               >
@@ -105,7 +105,7 @@ export default function ProgramsListingPage() {
       </section>
 
       {/* FAQs & Demo CTA */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-20">
+      <section className="bg-[#F4F6FF] py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="space-y-8">
             <SectionHeading

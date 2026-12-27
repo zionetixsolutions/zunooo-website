@@ -189,7 +189,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     src: "/images/program-piano.jpg",
     alt: "Hands performing on a grand piano in warm golden studio lighting",
     caption: "Focused grand piano touch and phrasing study during guided rehearsal.",
-    context: "Piano Master Program • Studio Practice",
+    context: "Piano Program • Studio Practice",
   },
   {
     id: "gal-2",
@@ -199,7 +199,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     src: "/images/program-guitar.jpg",
     alt: "Acoustic classical guitar held mid-chord in warm studio light",
     caption: "Precision chord voicing and right-hand articulation in golden afternoon light.",
-    context: "Guitar Master Program • Technique Session",
+    context: "Guitar Program • Technique Session",
   },
   {
     id: "gal-3",
@@ -207,9 +207,9 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: "Drums",
     type: "image",
     src: "/images/program-drums.svg",
-    alt: "Acoustic drum kit illustration in Warm Gold and Ivory",
+    alt: "Acoustic drum kit illustration in Royal Blue and Violet",
     caption: "Structured stick control, rudiments, and four-limb coordination blueprint.",
-    context: "Drums Master Program • Rhythm Studio",
+    context: "Drums Program • Rhythm Studio",
   },
   {
     id: "gal-4",
@@ -219,7 +219,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     src: "/images/program-keyboard.jpg",
     alt: "Weighted digital keyboard in a sunlit music studio",
     caption: "Combining notation fluency with rhythmic accompaniment and voice layering.",
-    context: "Keyboard Master Program • Arrangement",
+    context: "Keyboard Program • Arrangement",
   },
   {
     id: "gal-5",
@@ -229,7 +229,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     src: "/images/program-carnatic-vocal.jpg",
     alt: "Handcrafted wooden tanpura beside a glowing brass lamp",
     caption: "Sacred classical Shruti alignment from Sarali Varisai through Kriti rendering.",
-    context: "Carnatic Vocal Master Program • Classical Tradition",
+    context: "Carnatic Vocal Program • Classical Tradition",
   },
   {
     id: "gal-6",

@@ -12,7 +12,7 @@ import { FloatingDemoButton } from "@/components/layout/FloatingDemoButton";
 import { MotionProvider } from "@/components/providers/MotionProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-
+import { WelcomeSplash } from "@/components/layout/WelcomeSplash";
 export const metadata: Metadata = {
   title: {
     default: "ZUNOOO | Music Education Academy — Piano, Guitar, Drums, Keyboard & Carnatic Vocal",
@@ -35,16 +35,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="flex min-h-screen flex-col bg-[#F5F1E8] text-[#C6A66B] antialiased">
+      <body className="flex min-h-screen flex-col bg-[#F4F6FF] text-[#1A3B7A] antialiased">
         <MotionProvider>
           <a
             href="#main-content"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-[#C6A66B] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#F5F1E8]"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-gradient-to-r focus:from-[#087BFF] focus:to-[#922BFF] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
           >
             Skip to main content
           </a>
           <Navbar />
           <main id="main-content" className="flex-1">
+             <WelcomeSplash />
             {children}
           </main>
           <Footer />

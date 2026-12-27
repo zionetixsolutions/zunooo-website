@@ -16,7 +16,7 @@ export default function AboutPage() {
   return (
     <div>
       {/* Hero Intro */}
-      <section className="border-b border-[#C6A66B]/30 bg-[#F5F1E8] py-14 sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-[#F4F6FF] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <RevealSection className="space-y-6 lg:col-span-6">
             <SectionHeading
@@ -25,7 +25,7 @@ export default function AboutPage() {
               title="Structured Music Education Built on Patience, Rigour & Joy"
               subtitle="ZUNOOO exists to make conservatory-grade musical foundations approachable and motivating for learners at every stage of life."
             />
-            <p className="text-base leading-relaxed text-[#C6A66B]">
+            <p className="text-base leading-relaxed text-[#1A3B7A]">
               Whether a child is touching piano keys for the very first time, a
               teenager is preparing for international grade examinations, or an adult
               is fulfilling a long-held ambition in Guitar, Drums, Keyboard, or
@@ -47,6 +47,7 @@ export default function AboutPage() {
               alt="ZUNOOO sunlit conservatory music space with piano and acoustic guitar"
               aspectClass="aspect-[4/3]"
               ambient
+              frameVariant="purple"
               badge="About ZUNOOO"
             />
           </div>
@@ -54,12 +55,12 @@ export default function AboutPage() {
       </section>
 
       {/* Our Story, Vision & Mission */}
-      <section className="bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-gradient-to-br from-[#F4F6FF] via-[#F7F3FF] to-[#FDF2FF] py-16 text-[#1A3B7A] sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 md:grid-cols-3">
-            <RevealSection className="rounded-3xl border border-[#F5F1E8]/45 bg-[#F5F1E8] p-7 text-[#C6A66B]">
-              <Compass className="h-7 w-7" aria-hidden="true" />
-              <h2 className="font-display mt-4 text-2xl font-semibold">
+            <RevealSection className="rounded-3xl border border-[#087BFF]/35 bg-white p-7 text-[#1A3B7A]">
+              <Compass className="h-7 w-7 text-[#087BFF]" aria-hidden="true" />
+              <h2 className="font-display mt-4 text-2xl font-semibold text-[#087BFF]">
                 Our Story &amp; Background
               </h2>
               <p className="mt-3 text-sm leading-relaxed">
@@ -72,10 +73,10 @@ export default function AboutPage() {
 
             <RevealSection
               delay={0.08}
-              className="rounded-3xl border border-[#F5F1E8]/45 bg-[#F5F1E8] p-7 text-[#C6A66B]"
+              className="rounded-3xl border border-[#922BFF]/35 bg-white p-7 text-[#1A3B7A]"
             >
-              <Eye className="h-7 w-7" aria-hidden="true" />
-              <h2 className="font-display mt-4 text-2xl font-semibold">
+              <Eye className="h-7 w-7 text-[#922BFF]" aria-hidden="true" />
+              <h2 className="font-display mt-4 text-2xl font-semibold text-[#922BFF]">
                 Our Vision
               </h2>
               <p className="mt-3 text-sm leading-relaxed">
@@ -87,10 +88,10 @@ export default function AboutPage() {
 
             <RevealSection
               delay={0.16}
-              className="rounded-3xl border border-[#F5F1E8]/45 bg-[#F5F1E8] p-7 text-[#C6A66B]"
+              className="rounded-3xl border border-[#E000D8]/35 bg-white p-7 text-[#1A3B7A]"
             >
-              <Target className="h-7 w-7" aria-hidden="true" />
-              <h2 className="font-display mt-4 text-2xl font-semibold">
+              <Target className="h-7 w-7 text-[#E000D8]" aria-hidden="true" />
+              <h2 className="font-display mt-4 text-2xl font-semibold text-[#922BFF]">
                 Our Mission
               </h2>
               <p className="mt-3 text-sm leading-relaxed">
@@ -104,12 +105,13 @@ export default function AboutPage() {
       </section>
 
       {/* Teaching Philosophy & Educational Values */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-20">
+      <section className="bg-[#F4F6FF] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection>
             <SectionHeading
               eyebrow="Philosophy & Values"
               title="How We Think About Musical Growth"
+              tone="purple"
               align="center"
             />
           </RevealSection>
@@ -120,16 +122,19 @@ export default function AboutPage() {
                 icon: Music,
                 title: "Technique Serves Expression",
                 text: "Posture, finger control, rhythm, and Shruti precision are taught calmly so students gain the freedom to express music naturally.",
+                color: "blue",
               },
               {
                 icon: HeartHandshake,
                 title: "Personal Pace & Encouragement",
                 text: "Every learner absorbs music differently. Individual learning plans adapt to age, attention span, and personal goals without rushing.",
+                color: "purple",
               },
               {
                 icon: Users,
                 title: "Who Can Learn at ZUNOOO",
                 text: "Our programs welcome Children, Teenagers, and Adults — from complete beginners taking their first lesson to advancing exam candidates.",
+                color: "magenta",
               },
             ].map((val, idx) => {
               const Icon = val.icon;
@@ -137,15 +142,19 @@ export default function AboutPage() {
                 <RevealSection
                   key={val.title}
                   delay={idx * 0.08}
-                  className="rounded-3xl border border-[#C6A66B]/45 bg-[#C6A66B]/8 p-7"
+                  className="rounded-3xl border border-[#922BFF]/30 bg-white p-7"
                 >
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#C6A66B] bg-[#F5F1E8] text-[#C6A66B]">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#922BFF]/35 bg-[#F7F3FF] text-[#922BFF]">
                     <Icon className="h-6 w-6" aria-hidden="true" />
                   </span>
-                  <h3 className="font-display mt-5 text-2xl font-semibold text-[#C6A66B]">
+                  <h3
+                    className={`font-display mt-5 text-2xl font-semibold ${
+                      val.color === "blue" ? "text-[#087BFF]" : "text-[#922BFF]"
+                    }`}
+                  >
                     {val.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#C6A66B]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#1A3B7A]">
                     {val.text}
                   </p>
                 </RevealSection>
@@ -156,7 +165,7 @@ export default function AboutPage() {
       </section>
 
       {/* Why Choose ZUNOOO + CTA */}
-      <section className="border-t border-[#C6A66B]/30 bg-[#C6A66B]/10 py-16 sm:py-20">
+      <section className="border-t border-[#922BFF]/20 bg-[#F7F3FF] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection>
             <SectionHeading
@@ -167,15 +176,21 @@ export default function AboutPage() {
           </RevealSection>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {WHY_CHOOSE_ITEMS.map((item) => (
+            {WHY_CHOOSE_ITEMS.map((item, i) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#C6A66B]/45 bg-[#F5F1E8] p-6"
+                className={`rounded-2xl border bg-white p-6 ${
+                  i % 2 === 0 ? "border-[#087BFF]/35" : "border-[#922BFF]/35"
+                }`}
               >
-                <h3 className="font-display text-xl font-semibold text-[#C6A66B]">
+                <h3
+                  className={`font-display text-xl font-semibold ${
+                    i % 2 === 0 ? "text-[#087BFF]" : "text-[#922BFF]"
+                  }`}
+                >
                   {item.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C6A66B]">
+                <p className="mt-2 text-sm leading-relaxed text-[#1A3B7A]">
                   {item.description}
                 </p>
               </div>

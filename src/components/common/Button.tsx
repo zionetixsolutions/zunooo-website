@@ -11,10 +11,10 @@ import { ArrowRight, Loader2 } from "lucide-react";
 import type { MouseEvent, ReactNode } from "react";
 
 export type ButtonVariant =
-  | "primary" // Warm Gold fill, Ivory text
-  | "secondary" // Ivory fill, Warm Gold border & text
-  | "inverse" // Ivory fill on Gold surface, Gold text
-  | "inverse-outline"; // Gold surface, Ivory border & text
+  | "primary" // Electric Blue to Neon Purple gradient, white text
+  | "secondary" // White/light surface, Neon Purple border & text
+  | "inverse" // White surface on media/hero, Electric Blue text
+  | "inverse-outline"; // Light/translucent surface, Neon Purple-Magenta accent
 
 export type ButtonSize = "sm" | "md" | "lg";
 
@@ -48,13 +48,13 @@ export type ButtonProps = ButtonAsLinkProps | ButtonAsActionProps;
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    "bg-[#C6A66B] text-[#F5F1E8] border border-[#C6A66B] focus-visible:ring-[#C6A66B] focus-visible:ring-offset-[#F5F1E8]",
+    "bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white border border-[#087BFF]/80 shadow-[0_6px_18px_-6px_rgba(8,123,255,0.45)] hover:from-[#087BFF] hover:via-[#922BFF] hover:to-[#E000D8] hover:shadow-[0_10px_24px_-6px_rgba(146,43,255,0.5)] focus-visible:ring-[#087BFF] focus-visible:ring-offset-[#F4F6FF]",
   secondary:
-    "bg-[#F5F1E8] text-[#C6A66B] border border-[#C6A66B] focus-visible:ring-[#C6A66B] focus-visible:ring-offset-[#F5F1E8]",
+    "bg-white/90 text-[#922BFF] border border-[#922BFF] hover:bg-gradient-to-r hover:from-[#922BFF] hover:to-[#E000D8] hover:text-white hover:border-[#E000D8] hover:shadow-[0_8px_20px_-6px_rgba(146,43,255,0.35)] focus-visible:ring-[#922BFF] focus-visible:ring-offset-[#F4F6FF]",
   inverse:
-    "bg-[#F5F1E8] text-[#C6A66B] border border-[#F5F1E8] focus-visible:ring-[#F5F1E8] focus-visible:ring-offset-[#C6A66B]",
+    "bg-white text-[#087BFF] border border-[#087BFF]/35 shadow-[0_6px_18px_-6px_rgba(8,123,255,0.28)] hover:border-[#922BFF] hover:text-[#922BFF] focus-visible:ring-[#087BFF] focus-visible:ring-offset-[#F4F6FF]",
   "inverse-outline":
-    "bg-[#C6A66B] text-[#F5F1E8] border border-[#F5F1E8] focus-visible:ring-[#F5F1E8] focus-visible:ring-offset-[#C6A66B]",
+    "bg-[#F7F3FF] text-[#922BFF] border border-[#922BFF]/60 hover:bg-gradient-to-r hover:from-[#087BFF] hover:to-[#922BFF] hover:text-white hover:border-transparent focus-visible:ring-[#922BFF] focus-visible:ring-offset-[#F4F6FF]",
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {
@@ -64,9 +64,9 @@ const SIZE_CLASSES: Record<ButtonSize, string> = {
 };
 
 /**
- * Animated primary/secondary CTA button strictly using Warm Gold (#C6A66B)
- * and Ivory (#F5F1E8), featuring spring elevation, shimmer sweep, and
- * gentle magnetic pointer responsiveness.
+ * Animated primary/secondary CTA button using Electric Blue (#087BFF),
+ * Neon Purple (#922BFF), and Magenta (#E000D8), featuring spring elevation,
+ * shimmer sweep, and gentle magnetic pointer responsiveness.
  */
 export function Button(props: ButtonProps) {
   const {
@@ -102,9 +102,9 @@ export function Button(props: ButtonProps) {
   };
 
   const shimmerColor =
-    variant === "primary" || variant === "inverse-outline"
-      ? "bg-[#F5F1E8]/25"
-      : "bg-[#C6A66B]/15";
+    variant === "primary"
+      ? "bg-white/25"
+      : "bg-[#E000D8]/15";
 
   const sharedClasses = `group relative inline-flex items-center justify-center overflow-hidden rounded-full font-medium tracking-wide transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 select-none ${VARIANT_CLASSES[variant]} ${SIZE_CLASSES[size]} ${
     isDisabled ? "opacity-60 cursor-not-allowed" : "cursor-pointer"

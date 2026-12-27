@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function GalleryPage() {
   return (
     <div>
-      <section className="border-b border-[#C6A66B]/30 bg-[#F5F1E8] py-14 sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-[#F4F6FF] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="mx-auto max-w-3xl text-center">
             <SectionHeading
@@ -30,7 +30,7 @@ export default function GalleryPage() {
             <GalleryGrid items={GALLERY_ITEMS} />
           </div>
 
-          <p className="mt-10 text-center text-xs text-[#C6A66B]">
+          <p className="mt-10 text-center text-xs text-[#922BFF]">
             Note: Genuine student performance photography and videos will replace
             representative studio showcase media only with signed student/guardian
             permission.
@@ -38,17 +38,17 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      <section className="bg-[#C6A66B] py-14 text-[#F5F1E8] sm:py-16">
+      <section className="bg-gradient-to-r from-[#EEF3FF] via-[#F5EFFF] to-[#FCEEFF] py-14 text-[#1A3B7A] sm:py-16">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-semibold">
+          <h2 className="font-display text-3xl font-semibold text-[#922BFF]">
             Ready to Perform on Your Own Musical Journey?
           </h2>
-          <p className="mt-3 text-base">
+          <p className="mt-3 text-base text-[#1A3B7A]">
             Book a free demo class to experience ZUNOOO&apos;s structured coaching
             firsthand.
           </p>
           <div className="mt-6">
-            <Button href="/free-demo" variant="inverse" size="lg" showArrow>
+            <Button href="/free-demo" variant="primary" size="lg" showArrow>
               Book a Free Demo Class
             </Button>
           </div>

@@ -62,45 +62,49 @@ const sections = [
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="min-h-screen bg-[#F5F1E8] text-[#C6A66B]">
+    <main className="min-h-screen bg-[#F4F6FF] text-[#1A3B7A]">
       <section className="mx-auto max-w-4xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="mb-12 text-center">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em]">
+          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-[#E000D8]">
             ZUNOOO Music Academy
           </p>
 
-          <h1 className="font-display text-4xl font-bold sm:text-5xl">
+          <h1 className="font-display text-4xl font-bold text-[#087BFF] sm:text-5xl">
             Privacy Policy
           </h1>
 
-          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 opacity-80 sm:text-base">
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#1A3B7A] sm:text-base">
             Your privacy matters to us. This policy explains how we collect,
             use, store, and protect information you submit through our website.
           </p>
         </div>
 
         <div className="space-y-9">
-          {sections.map((section) => (
+          {sections.map((section, idx) => (
             <section key={section.title}>
-              <h2 className="mb-3 text-xl font-bold sm:text-2xl">
+              <h2
+                className={`mb-3 text-xl font-bold sm:text-2xl ${
+                  idx % 2 === 0 ? "text-[#087BFF]" : "text-[#922BFF]"
+                }`}
+              >
                 {section.title}
               </h2>
-              <p className="text-sm leading-8 opacity-85 sm:text-base">
+              <p className="text-sm leading-8 text-[#1A3B7A] sm:text-base">
                 {section.content}
               </p>
             </section>
           ))}
         </div>
 
-        <div className="mt-14 rounded-2xl border border-[#C6A66B]/35 p-6">
-          <h2 className="mb-2 text-lg font-bold">Contact Us</h2>
-          <p className="text-sm leading-7 opacity-85">
+        <div className="mt-14 rounded-2xl border border-[#922BFF]/35 bg-white p-6">
+          <h2 className="mb-2 text-lg font-bold text-[#922BFF]">Contact Us</h2>
+          <p className="text-sm leading-7 text-[#1A3B7A]">
             For privacy-related questions or requests, please contact us
             through our website.
           </p>
           <a
             href="/contact"
-            className="mt-4 inline-flex font-semibold underline underline-offset-4 transition-opacity hover:opacity-70"
+            className="mt-4 inline-flex font-semibold text-[#087BFF] underline underline-offset-4 transition-colors hover:text-[#E000D8]"
           >
             Visit Contact Page
           </a>

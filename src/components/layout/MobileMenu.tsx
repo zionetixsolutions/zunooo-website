@@ -64,7 +64,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
             onClick={onClose}
-            className="fixed inset-0 bg-[#C6A66B]/35 backdrop-blur-xs"
+            className="fixed inset-0 bg-[#922BFF]/20 backdrop-blur-xs"
           />
 
           {/* Slide-in Drawer */}
@@ -73,15 +73,15 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", stiffness: 320, damping: 32 }}
-            className="fixed inset-y-0 right-0 flex w-full max-w-sm flex-col justify-between overflow-y-auto border-l border-[#C6A66B] bg-[#F5F1E8] p-6 text-[#C6A66B]"
+            className="fixed inset-y-0 right-0 flex w-full max-w-sm flex-col justify-between overflow-y-auto border-l border-[#922BFF]/40 bg-[#F4F6FF] p-6 text-[#1A3B7A]"
           >
             <div>
               {/* Drawer Header */}
-              <div className="flex items-center justify-between border-b border-[#C6A66B]/35 pb-4">
+              <div className="flex items-center justify-between border-b border-[#922BFF]/25 pb-4">
                 <Link
                   href="/"
                   onClick={onClose}
-                  className="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]"
+                  className="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#922BFF]"
                 >
                   <Image
                     src="/logo/zunooo-mark.svg"
@@ -90,7 +90,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                     height={36}
                     className="h-9 w-9"
                   />
-                  <span className="font-display text-xl font-bold tracking-[0.14em] text-[#C6A66B]">
+                  <span className="font-display bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8] bg-clip-text text-xl font-bold tracking-[0.14em] text-transparent">
                     ZUNOOO
                   </span>
                 </Link>
@@ -100,7 +100,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                   type="button"
                   onClick={onClose}
                   aria-label="Close navigation menu"
-                  className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#C6A66B] bg-[#F5F1E8] text-lg font-medium text-[#C6A66B] transition-colors hover:bg-[#C6A66B] hover:text-[#F5F1E8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]"
+                  className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#922BFF]/50 bg-white text-lg font-medium text-[#922BFF] transition-colors hover:bg-gradient-to-r hover:from-[#922BFF] hover:to-[#E000D8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#922BFF]"
                 >
                   ✕
                 </button>
@@ -117,8 +117,8 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                         onClick={onClose}
                         className={`flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium transition-colors ${
                           isActive
-                            ? "bg-[#C6A66B] text-[#F5F1E8]"
-                            : "text-[#C6A66B] hover:bg-[#C6A66B]/10"
+                            ? "bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white"
+                            : "text-[#1A3B7A] hover:bg-[#922BFF]/10 hover:text-[#922BFF]"
                         }`}
                       >
                         {item.label}
@@ -128,15 +128,15 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                 })}
 
                 {/* Expandable Programs Section */}
-                <li className="rounded-xl border border-[#C6A66B]/30 bg-[#C6A66B]/5">
+                <li className="rounded-xl border border-[#922BFF]/30 bg-white/75">
                   <div className="flex items-center justify-between">
                     <Link
                       href="/programs"
                       onClick={onClose}
                       className={`flex-1 rounded-l-xl px-4 py-3 text-base font-medium transition-colors ${
                         pathname === "/programs"
-                          ? "bg-[#C6A66B] text-[#F5F1E8]"
-                          : "text-[#C6A66B] hover:bg-[#C6A66B]/10"
+                          ? "bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white"
+                          : "text-[#1A3B7A] hover:bg-[#922BFF]/10 hover:text-[#922BFF]"
                       }`}
                     >
                       Programs
@@ -146,7 +146,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                       onClick={() => setProgramsOpen((prev) => !prev)}
                       aria-expanded={programsOpen}
                       aria-label="Toggle five music programs list"
-                      className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-r-xl border-l border-[#C6A66B]/25 text-[#C6A66B] hover:bg-[#C6A66B]/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]"
+                      className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-r-xl border-l border-[#922BFF]/20 text-[#922BFF] hover:bg-[#E000D8]/10 hover:text-[#E000D8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#922BFF]"
                     >
                       <motion.span
                         animate={{ rotate: programsOpen ? 180 : 0 }}
@@ -164,7 +164,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.25 }}
-                        className="space-y-1 overflow-hidden border-t border-[#C6A66B]/25 px-3 py-2"
+                        className="space-y-1 overflow-hidden border-t border-[#922BFF]/20 px-3 py-2"
                       >
                         {PROGRAM_NAV_ITEMS.map((prog) => {
                           const activeProg = pathname === prog.href;
@@ -175,8 +175,8 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                                 onClick={onClose}
                                 className={`block rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
                                   activeProg
-                                    ? "bg-[#C6A66B] text-[#F5F1E8]"
-                                    : "text-[#C6A66B] hover:bg-[#C6A66B]/15"
+                                    ? "bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white"
+                                    : "text-[#1A3B7A] hover:bg-[#922BFF]/10 hover:text-[#922BFF]"
                                 }`}
                               >
                                 {prog.label}
@@ -198,8 +198,8 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                         onClick={onClose}
                         className={`flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium transition-colors ${
                           isActive
-                            ? "bg-[#C6A66B] text-[#F5F1E8]"
-                            : "text-[#C6A66B] hover:bg-[#C6A66B]/10"
+                            ? "bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white"
+                            : "text-[#1A3B7A] hover:bg-[#922BFF]/10 hover:text-[#922BFF]"
                         }`}
                       >
                         {item.label}
@@ -211,15 +211,15 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
             </div>
 
             {/* Sticky Demo CTA */}
-            <div className="mt-8 border-t border-[#C6A66B]/30 pt-5">
+            <div className="mt-8 border-t border-[#922BFF]/25 pt-5">
               <Link
                 href="/free-demo"
                 onClick={onClose}
-                className="flex w-full items-center justify-center rounded-full bg-[#C6A66B] px-6 py-3.5 text-center text-sm font-semibold tracking-wide text-[#F5F1E8] transition-transform active:scale-95"
+                className="flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8] px-6 py-3.5 text-center text-sm font-semibold tracking-wide text-white transition-transform active:scale-95"
               >
                 Book a Free Demo Class
               </Link>
-              <p className="mt-3 text-center text-xs text-[#C6A66B]">
+              <p className="mt-3 text-center text-xs text-[#922BFF]">
                 Piano • Guitar • Drums • Keyboard • Carnatic Vocal
               </p>
             </div>

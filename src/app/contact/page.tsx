@@ -3,7 +3,6 @@ import { Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { RevealSection } from "@/components/common/RevealSection";
-import { Button } from "@/components/common/Button";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -13,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <section className="bg-[#F5F1E8] py-14 sm:py-20">
+    <section className="bg-[#F4F6FF] py-14 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Contact Channels */}
@@ -22,7 +21,7 @@ export default function ContactPage() {
               as="h1"
               eyebrow="Get in Touch"
               title="Contact ZUNOOO"
-              subtitle="Reach out with questions about our five Master Programs, international exam preparation, fees, or scheduling."
+              subtitle="Reach out with questions about our five programs, international exam preparation, fees, or scheduling."
             />
 
             
@@ -52,23 +51,36 @@ export default function ContactPage() {
       detail:
         "Official YouTube, Instagram, and Facebook URLs will be linked once confirmed by the client.",
     },
-  ].map((channel) => {
+  ].map((channel, idx) => {
     const Icon = channel.icon;
+    const isBlue = idx % 2 === 0;
     return (
       <div
         key={channel.title}
-        className="flex aspect-square min-h-0 w-full flex-col items-start justify-center gap-3 overflow-hidden rounded-2xl border border-[#C6A66B]/45 bg-[#C6A66B]/6 p-4 sm:p-5"
-    >
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#C6A66B] text-[#F5F1E8]">
+        className={`flex aspect-square min-h-0 w-full flex-col items-start justify-center gap-3 overflow-hidden rounded-2xl border bg-white p-4 sm:p-5 ${
+          isBlue ? "border-[#087BFF]/35" : "border-[#922BFF]/35"
+        }`}
+      >
+        <span
+          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-white ${
+            isBlue
+              ? "bg-gradient-to-br from-[#087BFF] to-[#922BFF]"
+              : "bg-gradient-to-br from-[#922BFF] to-[#E000D8]"
+          }`}
+        >
           <Icon className="h-5 w-5" aria-hidden="true" />
         </span>
 
         <div>
-          <h2 className="font-display text-sm font-semibold text-[#C6A66B] sm:text-base">
+          <h2
+            className={`font-display text-sm font-semibold sm:text-base ${
+              isBlue ? "text-[#087BFF]" : "text-[#922BFF]"
+            }`}
+          >
             {channel.title}
           </h2>
 
-          <p className="mt-2 text-xs leading-relaxed text-[#C6A66B] sm:text-sm">
+          <p className="mt-2 text-xs leading-relaxed text-[#1A3B7A] sm:text-sm">
                {channel.detail}
           </p>
         </div>

@@ -64,18 +64,18 @@ export function ContactForm() {
       <motion.div
         initial={{ opacity: 0, scale: 0.97 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="rounded-3xl border-2 border-[#C6A66B] bg-[#F5F1E8] p-8 text-center text-[#C6A66B]"
+        className="rounded-3xl border-2 border-[#087BFF]/45 bg-white p-8 text-center text-[#1A3B7A] shadow-sm"
         role="status"
       >
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#C6A66B] text-[#F5F1E8]">
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-r from-[#087BFF] to-[#922BFF] text-white shadow-sm">
           <CheckCircle2 className="h-7 w-7" aria-hidden="true" />
         </div>
-        <h3 className="font-display mt-5 text-2xl font-semibold">
+        <h3 className="font-display mt-5 text-2xl font-semibold text-[#087BFF]">
           Message Sent Successfully
         </h3>
-        <p className="mt-2 text-sm leading-relaxed">
+        <p className="mt-2 text-sm leading-relaxed text-[#1A3B7A]">
           Thank you for reaching out to ZUNOOO. Your general enquiry reference is{" "}
-          <span className="font-semibold">{submittedRef}</span>.
+          <span className="font-semibold text-[#E000D8]">{submittedRef}</span>.
         </p>
         <div className="mt-6">
           <Button
@@ -91,22 +91,22 @@ export function ContactForm() {
   }
 
   const inputClass =
-    "w-full rounded-xl border border-[#C6A66B]/60 bg-[#F5F1E8] px-4 py-3 text-sm font-medium text-[#C6A66B] placeholder:text-[#C6A66B]/60 transition-colors focus:border-[#C6A66B] focus:outline-none focus:ring-2 focus:ring-[#C6A66B]/40";
+    "w-full rounded-xl border border-[#087BFF]/35 bg-[#F4F6FF] px-4 py-3 text-sm font-medium text-[#1A3B7A] placeholder:text-[#1A3B7A]/50 transition-colors focus:border-[#922BFF] focus:outline-none focus:ring-2 focus:ring-[#922BFF]/25";
 
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="space-y-5 rounded-3xl border border-[#C6A66B]/55 bg-[#F5F1E8] p-6 sm:p-8"
+      className="space-y-5 rounded-3xl border border-[#922BFF]/30 bg-white p-6 shadow-sm sm:p-8"
     >
-      <h2 className="font-display text-2xl font-semibold text-[#C6A66B] sm:text-3xl">
+      <h2 className="font-display text-2xl font-semibold text-[#087BFF] sm:text-3xl">
         General Contact Form
       </h2>
 
       {serverError && (
         <div
           role="alert"
-          className="flex items-start gap-2.5 rounded-2xl border border-dashed border-[#C6A66B] bg-[#C6A66B]/12 p-4 text-sm font-medium text-[#C6A66B]"
+          className="flex items-start gap-2.5 rounded-2xl border border-dashed border-[#E000D8] bg-[#E000D8]/10 p-4 text-sm font-medium text-[#E000D8]"
         >
           <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
           <span>{serverError}</span>
@@ -117,7 +117,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-fullName"
-            className="mb-1.5 block text-sm font-semibold text-[#C6A66B]"
+            className="mb-1.5 block text-sm font-semibold text-[#087BFF]"
           >
             Full Name *
           </label>
@@ -129,7 +129,7 @@ export function ContactForm() {
             {...register("fullName")}
           />
           {errors.fullName && (
-            <p className="mt-1 text-xs font-semibold text-[#C6A66B]">
+            <p className="mt-1 text-xs font-semibold text-[#E000D8]">
               {errors.fullName.message}
             </p>
           )}
@@ -138,7 +138,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-email"
-            className="mb-1.5 block text-sm font-semibold text-[#C6A66B]"
+            className="mb-1.5 block text-sm font-semibold text-[#922BFF]"
           >
             Email Address *
           </label>
@@ -150,7 +150,7 @@ export function ContactForm() {
             {...register("email")}
           />
           {errors.email && (
-            <p className="mt-1 text-xs font-semibold text-[#C6A66B]">
+            <p className="mt-1 text-xs font-semibold text-[#E000D8]">
               {errors.email.message}
             </p>
           )}
@@ -161,9 +161,9 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-phone"
-            className="mb-1.5 block text-sm font-semibold text-[#C6A66B]"
+            className="mb-1.5 block text-sm font-semibold text-[#922BFF]"
           >
-            Phone / WhatsApp <span className="font-normal">(Optional)</span>
+            Phone / WhatsApp <span className="font-normal text-[#1A3B7A]/70">(Optional)</span>
           </label>
           <input
             id="contact-phone"
@@ -173,7 +173,7 @@ export function ContactForm() {
             {...register("phone")}
           />
           {errors.phone && (
-            <p className="mt-1 text-xs font-semibold text-[#C6A66B]">
+            <p className="mt-1 text-xs font-semibold text-[#E000D8]">
               {errors.phone.message}
             </p>
           )}
@@ -182,7 +182,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-subject"
-            className="mb-1.5 block text-sm font-semibold text-[#C6A66B]"
+            className="mb-1.5 block text-sm font-semibold text-[#087BFF]"
           >
             Subject *
           </label>
@@ -194,7 +194,7 @@ export function ContactForm() {
             {...register("subject")}
           />
           {errors.subject && (
-            <p className="mt-1 text-xs font-semibold text-[#C6A66B]">
+            <p className="mt-1 text-xs font-semibold text-[#E000D8]">
               {errors.subject.message}
             </p>
           )}
@@ -204,7 +204,7 @@ export function ContactForm() {
       <div>
         <label
           htmlFor="contact-message"
-          className="mb-1.5 block text-sm font-semibold text-[#C6A66B]"
+          className="mb-1.5 block text-sm font-semibold text-[#087BFF]"
         >
           Message *
         </label>
@@ -216,17 +216,17 @@ export function ContactForm() {
           {...register("message")}
         />
         {errors.message && (
-          <p className="mt-1 text-xs font-semibold text-[#C6A66B]">
+          <p className="mt-1 text-xs font-semibold text-[#E000D8]">
             {errors.message.message}
           </p>
         )}
       </div>
 
-      <div className="rounded-2xl border border-[#C6A66B]/35 bg-[#C6A66B]/8 p-3.5">
-        <label className="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-[#C6A66B] sm:text-sm">
+      <div className="rounded-2xl border border-[#922BFF]/30 bg-[#F7F3FF] p-3.5">
+        <label className="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-[#1A3B7A] sm:text-sm">
           <input
             type="checkbox"
-            className="mt-0.5 h-4 w-4 shrink-0 accent-[#C6A66B]"
+            className="mt-0.5 h-4 w-4 shrink-0 accent-[#922BFF]"
             {...register("consent")}
           />
          <span>
@@ -236,7 +236,7 @@ export function ContactForm() {
            href="/privacy-policy"
            target="_blank"
            rel="noopener noreferrer"
-           className="font-semibold underline underline-offset-2 hover:opacity-70"
+           className="font-semibold text-[#087BFF] underline decoration-[#E000D8]/60 underline-offset-2 hover:text-[#922BFF]"
           >
          Privacy Policy
          </a>
@@ -244,7 +244,7 @@ export function ContactForm() {
         </span>
         </label>
         {errors.consent && (
-          <p className="mt-1 text-xs font-semibold text-[#C6A66B]">
+          <p className="mt-1 text-xs font-semibold text-[#E000D8]">
             {errors.consent.message}
           </p>
         )}

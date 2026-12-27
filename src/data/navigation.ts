@@ -13,31 +13,31 @@ export interface ProgramNavItem {
 
 export const PROGRAM_NAV_ITEMS: ProgramNavItem[] = [
   {
-    label: "Piano Master Program",
+    label: "Piano Program",
     shortLabel: "Piano",
     href: "/programs/piano",
     slug: "piano",
   },
   {
-    label: "Guitar Master Program",
+    label: "Guitar Program",
     shortLabel: "Guitar",
     href: "/programs/guitar",
     slug: "guitar",
   },
   {
-    label: "Drums Master Program",
+    label: "Drums Program",
     shortLabel: "Drums",
     href: "/programs/drums",
     slug: "drums",
   },
   {
-    label: "Keyboard Master Program",
+    label: "Keyboard Program",
     shortLabel: "Keyboard",
     href: "/programs/keyboard",
     slug: "keyboard",
   },
   {
-    label: "Carnatic Vocal Master Program",
+    label: "Carnatic Vocal Program",
     shortLabel: "Carnatic Vocal",
     href: "/programs/carnatic-vocal",
     slug: "carnatic-vocal",

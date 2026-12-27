@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
-  <rect width="900" height="600" fill="#F5F1E8"/>
-  <!-- Stage spotlights in Warm Gold -->
-  <polygon points="220,0 70,510 370,510" fill="#C6A66B" fill-opacity="0.1"/>
-  <polygon points="450,0 260,510 640,510" fill="#C6A66B" fill-opacity="0.14"/>
-  <polygon points="680,0 530,510 830,510" fill="#C6A66B" fill-opacity="0.1"/>
+  <rect width="900" height="600" fill="#F4F6FF"/>
+  <!-- Stage spotlights in Logo Blue, Purple & Magenta -->
+  <polygon points="220,0 70,510 370,510" fill="#087BFF" fill-opacity="0.09"/>
+  <polygon points="450,0 260,510 640,510" fill="#922BFF" fill-opacity="0.1"/>
+  <polygon points="680,0 530,510 830,510" fill="#E000D8" fill-opacity="0.07"/>
   <!-- Stage proscenium arch -->
-  <path d="M60 510V170C60 95 120 35 195 35H705C780 35 840 95 840 170V510" stroke="#C6A66B" stroke-width="2.5" stroke-opacity="0.45"/>
+  <path d="M60 510V170C60 95 120 35 195 35H705C780 35 840 95 840 170V510" stroke="#087BFF" stroke-width="2.5" stroke-opacity="0.45"/>
   <!-- Stage platform -->
-  <rect x="60" y="475" width="780" height="45" rx="6" fill="#C6A66B" fill-opacity="0.2" stroke="#C6A66B" stroke-width="2.5"/>
+  <rect x="60" y="475" width="780" height="45" rx="6" fill="#087BFF" fill-opacity="0.14" stroke="#922BFF" stroke-width="2.5"/>
   <!-- Center Grand Piano Silhouette -->
-  <path d="M320 370C320 315 375 275 445 280C500 285 520 325 565 335C605 344 625 365 625 395H320V370Z" fill="#C6A66B" fill-opacity="0.25" stroke="#C6A66B" stroke-width="3"/>
-  <line x1="340" y1="395" x2="340" y2="475" stroke="#C6A66B" stroke-width="4"/>
-  <line x1="465" y1="395" x2="465" y2="475" stroke="#C6A66B" stroke-width="4"/>
-  <line x1="598" y1="395" x2="598" y2="475" stroke="#C6A66B" stroke-width="4"/>
+  <path d="M320 370C320 315 375 275 445 280C500 285 520 325 565 335C605 344 625 365 625 395H320V370Z" fill="#087BFF" fill-opacity="0.18" stroke="#087BFF" stroke-width="3"/>
+  <line x1="340" y1="395" x2="340" y2="475" stroke="#087BFF" stroke-width="4"/>
+  <line x1="465" y1="395" x2="465" y2="475" stroke="#087BFF" stroke-width="4"/>
+  <line x1="598" y1="395" x2="598" y2="475" stroke="#087BFF" stroke-width="4"/>
   <!-- Open piano lid -->
-  <path d="M335 330L505 215L580 338" stroke="#C6A66B" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="490" y1="226" x2="475" y2="335" stroke="#C6A66B" stroke-width="2"/>
+  <path d="M335 330L505 215L580 338" stroke="#922BFF" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="490" y1="226" x2="475" y2="335" stroke="#E000D8" stroke-width="2"/>
   <!-- Left Musician Stand & Acoustic Guitar Silhouette -->
-  <line x1="190" y1="350" x2="190" y2="475" stroke="#C6A66B" stroke-width="3"/>
-  <rect x="160" y="325" width="60" height="36" rx="4" fill="#F5F1E8" stroke="#C6A66B" stroke-width="2.5"/>
+  <line x1="190" y1="350" x2="190" y2="475" stroke="#087BFF" stroke-width="3"/>
+  <rect x="160" y="325" width="60" height="36" rx="4" fill="#F4F6FF" stroke="#087BFF" stroke-width="2.5"/>
   <!-- Right Vocal / Tanpura Stand -->
-  <line x1="710" y1="315" x2="710" y2="475" stroke="#C6A66B" stroke-width="3"/>
-  <circle cx="710" cy="300" r="14" fill="#C6A66B" fill-opacity="0.3" stroke="#C6A66B" stroke-width="2.5"/>
-  <path d="M685 272C698 258 722 258 735 272" stroke="#C6A66B" stroke-width="2" stroke-linecap="round"/>
-  <path d="M672 255C692 235 728 235 748 255" stroke="#C6A66B" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.6"/>
+  <line x1="710" y1="315" x2="710" y2="475" stroke="#922BFF" stroke-width="3"/>
+  <circle cx="710" cy="300" r="14" fill="#922BFF" fill-opacity="0.22" stroke="#922BFF" stroke-width="2.5"/>
+  <path d="M685 272C698 258 722 258 735 272" stroke="#E000D8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M672 255C692 235 728 235 748 255" stroke="#087BFF" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.65"/>
   <!-- Decorative musical garland waves -->
-  <path d="M120 140Q300 95 450 140T780 140" stroke="#C6A66B" stroke-width="2" stroke-dasharray="5 5" stroke-opacity="0.5"/>
-  <circle cx="450" cy="140" r="7" fill="#C6A66B"/>
+  <path d="M120 140Q300 95 450 140T780 140" stroke="#922BFF" stroke-width="2" stroke-dasharray="5 5" stroke-opacity="0.5"/>
+  <circle cx="450" cy="140" r="7" fill="#E000D8"/>
 </svg>

@@ -11,24 +11,23 @@ export interface FAQItem {
 
 interface FAQAccordionProps {
   items: FAQItem[];
-  tone?: "gold-on-ivory" | "ivory-on-gold";
+  tone?: "blue" | "purple" | "gold-on-ivory" | "ivory-on-gold";
 }
 
 export function FAQAccordion({
   items,
-  tone = "gold-on-ivory",
+  tone = "blue",
 }: FAQAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const isPurple = tone === "purple" || tone === "ivory-on-gold";
 
-  const cardClasses =
-    tone === "gold-on-ivory"
-      ? "border-[#C6A66B]/40 bg-[#F5F1E8] text-[#C6A66B]"
-      : "border-[#F5F1E8]/40 bg-[#C6A66B] text-[#F5F1E8]";
+  const cardClasses = isPurple
+    ? "border-[#922BFF]/30 bg-white text-[#1A3B7A] hover:border-[#E000D8]/60"
+    : "border-[#087BFF]/30 bg-white text-[#1A3B7A] hover:border-[#922BFF]/60";
 
-  const iconWrapClasses =
-    tone === "gold-on-ivory"
-      ? "border-[#C6A66B]/40 bg-[#C6A66B]/10 text-[#C6A66B]"
-      : "border-[#F5F1E8]/40 bg-[#F5F1E8]/15 text-[#F5F1E8]";
+  const iconWrapClasses = isPurple
+    ? "border-[#E000D8]/35 bg-[#E000D8]/10 text-[#E000D8]"
+    : "border-[#922BFF]/35 bg-[#922BFF]/10 text-[#922BFF]";
 
   return (
     <div className="space-y-3">
@@ -50,7 +49,7 @@ export function FAQAccordion({
               onClick={() => setOpenIndex(isOpen ? null : idx)}
               className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-current sm:px-6 sm:py-5"
             >
-              <span className="font-display text-lg font-medium sm:text-xl">
+              <span className="font-display text-lg font-medium text-[#087BFF] sm:text-xl">
                 {item.question}
               </span>
               <motion.span

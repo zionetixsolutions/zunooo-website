@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function FreeDemoPage() {
   return (
-    <section className="bg-[#F5F1E8] py-14 sm:py-20">
+    <section className="bg-[#F4F6FF] py-14 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Explanation */}
@@ -25,11 +25,11 @@ export default function FreeDemoPage() {
               subtitle="Submit your enquiry below and our team will coordinate a live one-on-one introductory demo session at a mutually confirmed time."
             />
 
-            <div className="space-y-4 rounded-3xl border border-[#C6A66B]/45 bg-[#C6A66B]/8 p-6">
-              <h2 className="font-display text-xl font-semibold text-[#C6A66B]">
+            <div className="space-y-4 rounded-3xl border border-[#922BFF]/30 bg-white p-6">
+              <h2 className="font-display text-xl font-semibold text-[#922BFF]">
                 What Happens During Your Demo?
               </h2>
-              <ul className="space-y-3 text-sm text-[#C6A66B]">
+              <ul className="space-y-3 text-sm text-[#1A3B7A]">
                 {[
                   {
                     icon: Music,
@@ -52,7 +52,7 @@ export default function FreeDemoPage() {
                   return (
                     <li key={step.text} className="flex items-start gap-3">
                       <Icon
-                        className="mt-0.5 h-4 w-4 shrink-0"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#E000D8]"
                         aria-hidden="true"
                       />
                       <span>{step.text}</span>
@@ -62,8 +62,8 @@ export default function FreeDemoPage() {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-[#C6A66B]/40 bg-[#C6A66B] p-5 text-sm text-[#F5F1E8]">
-              <p className="font-semibold">Simple &amp; Direct Enquiry</p>
+            <div className="rounded-2xl border border-[#087BFF]/35 bg-gradient-to-br from-[#EEF3FF] via-[#F5EFFF] to-[#FCEEFF] p-5 text-sm text-[#1A3B7A]">
+              <p className="font-semibold text-[#087BFF]">Simple &amp; Direct Enquiry</p>
               <p className="mt-1 leading-relaxed">
                 No user account, login, or payment is required to submit a free demo
                 request. Preferred time slots are subject to final confirmation by
@@ -76,7 +76,7 @@ export default function FreeDemoPage() {
           <div className="lg:col-span-7">
             <Suspense
               fallback={
-                <div className="rounded-3xl border border-[#C6A66B]/40 bg-[#F5F1E8] p-10 text-center text-sm font-medium text-[#C6A66B]">
+                <div className="rounded-3xl border border-[#922BFF]/30 bg-white p-10 text-center text-sm font-medium text-[#922BFF]">
                   Loading demo enquiry form...
                 </div>
               }

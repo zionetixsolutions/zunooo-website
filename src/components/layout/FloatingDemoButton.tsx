@@ -29,7 +29,7 @@ export function FloatingDemoButton() {
 <Link
   href="/free-demo"
   aria-label="Book a free demo"
-  className="group flex h-14 w-14 items-center justify-start gap-3 overflow-hidden rounded-full border border-[#C6A66B] bg-[#C6A66B] text-[#F5F1E8] shadow-[0_8px_25px_rgba(0,0,0,0.22)] transition-all duration-300 ease-in-out hover:w-48 hover:rounded-2xl hover:shadow-[0_12px_35px_rgba(0,0,0,0.30)] focus-visible:w-48 focus-visible:rounded-2xl"
+  className="group flex h-14 w-14 items-center justify-start gap-3 overflow-hidden rounded-full border border-white/60 bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8] text-white shadow-[0_8px_24px_rgba(146,43,255,0.35)] transition-all duration-300 ease-in-out hover:w-48 hover:rounded-2xl hover:shadow-[0_12px_30px_rgba(224,0,216,0.4)] focus-visible:w-48 focus-visible:rounded-2xl"
 >
   <span className="flex h-14 w-14 shrink-0 items-center justify-center">
     <CalendarDays size={22} strokeWidth={1.8} />

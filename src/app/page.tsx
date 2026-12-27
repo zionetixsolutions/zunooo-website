@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Award, CheckCircle2, Compass, Layers, Music2, Sparkles } from "lucide-react";
+import { CheckCircle2, Compass, Layers, Music2, Sparkles } from "lucide-react";
 import { PROGRAMS } from "@/data/programs";
 import {
   ASSESSMENT_HIGHLIGHTS,
@@ -7,7 +7,6 @@ import {
   GALLERY_ITEMS,
   METHODOLOGY_STEPS,
   TESTIMONIALS_PLACEHOLDER,
-  WHY_CHOOSE_ITEMS,
 } from "@/data/siteContent";
 import { HomeHero } from "@/components/home/HomeHero";
 import { ProgramCard } from "@/components/programs/ProgramCard";
@@ -16,6 +15,7 @@ import { RevealSection } from "@/components/common/RevealSection";
 import { AnimatedImage } from "@/components/common/AnimatedImage";
 import { Button } from "@/components/common/Button";
 import { WhyChooseCarousel } from "@/components/home/WhyChooseCarousel";
+
 
 export const metadata: Metadata = {
   title: "Home",
@@ -31,15 +31,15 @@ export default function HomePage() {
       <HomeHero />
 
       {/* 2. About Preview */}
-      <section className="border-b border-[#C6A66B]/25 bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-gradient-to-br from-[#F4F6FF] via-[#F7F3FF] to-[#FDF2FF] py-16 text-[#1A3B7A] sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <RevealSection className="space-y-5 lg:col-span-7">
             <SectionHeading
               eyebrow="About ZUNOOO"
               title="Dedicated to Thoughtful, Enduring Music Education"
-              tone="ivory-on-gold"
+              tone="purple"
             />
-            <p className="text-base leading-relaxed text-[#F5F1E8] sm:text-lg">
+            <p className="text-base leading-relaxed text-[#1A3B7A] sm:text-lg">
               ZUNOOO brings clarity, structured curriculum design, and attentive
               mentorship to learners of every age. Rather than rushed songs or
               unstructured sessions, students progress through well-defined modules
@@ -47,7 +47,7 @@ export default function HomePage() {
               performance.
             </p>
             <div className="pt-2">
-              <Button href="/about" variant="inverse" size="md" showArrow>
+              <Button href="/about" variant="secondary" size="md" showArrow>
                 Read Our Story &amp; Vision
               </Button>
             </div>
@@ -58,28 +58,40 @@ export default function HomePage() {
               {
                 label: "Children & Teens",
                 detail: "Age-adapted pacing, focus, and milestone celebrations.",
+                accent: "blue",
               },
               {
                 label: "Adult Learners",
                 detail: "Respectful, goal-oriented pathways for beginners or returners.",
+                accent: "purple",
               },
               {
                 label: "Western & Carnatic",
-                detail: "Four instrumental master tracks plus dedicated Carnatic Vocal.",
+                detail: "Four instrumental tracks plus dedicated Carnatic Vocal.",
+                accent: "purple",
               },
               {
                 label: "No Account Needed",
                 detail: "Explore programs freely and enquire directly for a free demo.",
+                accent: "blue",
               },
             ].map((item) => (
               <div
                 key={item.label}
-                className="rounded-2xl border border-[#F5F1E8]/40 bg-[#F5F1E8]/10 p-5"
+                className={`rounded-2xl border bg-white p-5 shadow-sm transition-colors ${
+                  item.accent === "blue"
+                    ? "border-[#087BFF]/35 hover:border-[#087BFF]"
+                    : "border-[#922BFF]/35 hover:border-[#E000D8]"
+                }`}
               >
-                <h3 className="font-display text-lg font-semibold text-[#F5F1E8]">
+                <h3
+                  className={`font-display text-lg font-semibold ${
+                    item.accent === "blue" ? "text-[#087BFF]" : "text-[#922BFF]"
+                  }`}
+                >
                   {item.label}
                 </h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#F5F1E8]">
+                <p className="mt-1.5 text-sm leading-relaxed text-[#1A3B7A]">
                   {item.detail}
                 </p>
               </div>
@@ -89,12 +101,12 @@ export default function HomePage() {
       </section>
 
       {/* 3. Programs Preview (All 5 Programs) */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-22">
+      <section className="bg-[#F4F6FF] py-16 sm:py-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Our Five Programs"
-              title="Master Programs Crafted for Every Musical Voice"
+              title="Programs Crafted for Every Musical Voice"
               subtitle="Explore our five structured curricula. Select any program to inspect its complete module-by-module syllabus."
             />
             <div className="shrink-0">
@@ -114,13 +126,14 @@ export default function HomePage() {
 
       
 {/* 4. Why Choose ZUNOOO */}
-<section className="overflow-hidden border-y border-[#C6A66B]/30 bg-[#C6A66B]/10 py-12 sm:py-14">
+<section className="overflow-hidden border-y border-[#922BFF]/20 bg-[#F7F3FF] py-12 sm:py-14">
   <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
     <RevealSection className="mb-8">
       <SectionHeading
         eyebrow="The ZUNOOO Difference"
         title="Why Students & Parents Choose ZUNOOO"
+        tone="purple"
         align="center"
       />
     </RevealSection>
@@ -132,7 +145,7 @@ export default function HomePage() {
 
 
 {/* 5. Student Assessment & Evaluation */}
-<section className="bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-20">
+<section className="border-b border-[#087BFF]/20 bg-gradient-to-br from-[#F4F6FF] via-[#F7F3FF] to-[#FDF2FF] py-16 text-[#1A3B7A] sm:py-20">
   <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <RevealSection className="grid items-center gap-12 lg:grid-cols-12">
 
@@ -141,21 +154,25 @@ export default function HomePage() {
         <SectionHeading
           eyebrow="Learn. Perform. Improve."
           title="Your Musical Progress, Our Priority."
-          tone="ivory-on-gold"
+          tone="blue"
           subtitle="At ZUNOOO, students demonstrate their musical understanding through practical assignments, video-based examinations and continuous teacher evaluation."
         />
 
-        <p className="text-sm leading-relaxed text-[#F5F1E8]/90">
+        <p className="text-sm leading-relaxed text-[#1A3B7A]">
           Our dedicated examination interface allows students to access
           assignments, submit recorded performances, receive marks and
           feedback, and review their previous assessment records.
         </p>
 
         <div className="flex flex-wrap gap-2 pt-2">
-          {ASSESSMENT_PROGRAMS.map((program) => (
+          {ASSESSMENT_PROGRAMS.map((program, i) => (
             <span
               key={program}
-              className="rounded-full border border-[#F5F1E8]/50 bg-[#F5F1E8]/10 px-3 py-2 text-xs font-semibold text-[#F5F1E8]"
+              className={`rounded-full border bg-white px-3 py-2 text-xs font-semibold ${
+                i % 2 === 0
+                  ? "border-[#087BFF]/45 text-[#087BFF]"
+                  : "border-[#922BFF]/45 text-[#922BFF]"
+              }`}
             >
               {program}
             </span>
@@ -165,7 +182,7 @@ export default function HomePage() {
         <div className="pt-3">
           <Button
             href="/international-exams"
-            variant="inverse"
+            variant="primary"
             size="md"
             showArrow
           >
@@ -237,20 +254,20 @@ export default function HomePage() {
     return (
       <div
         key={item.title}
-        className="assessment-slide mx-auto flex aspect-square w-full max-w-[520px] flex-col items-center justify-center rounded-3xl border border-[#F5F1E8]/45 bg-[#F5F1E8] p-8 text-center text-[#C6A66B] shadow-xl sm:p-10"
+        className="assessment-slide mx-auto flex aspect-square w-full max-w-[520px] flex-col items-center justify-center rounded-3xl border border-[#922BFF]/35 bg-white p-8 text-center text-[#1A3B7A] shadow-[0_18px_45px_-16px_rgba(146,43,255,0.28)] sm:p-10"
         style={{
           animationDelay: `${idx * 4}s`,
         }}
       >
-        <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#C6A66B] text-[#F5F1E8]">
+        <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#087BFF] via-[#922BFF] to-[#E000D8] text-white">
           <Icon className="h-8 w-8" aria-hidden="true" />
         </div>
 
-        <h3 className="font-display text-2xl font-semibold">
+        <h3 className="font-display text-2xl font-semibold text-[#922BFF]">
           {item.title}
         </h3>
 
-        <p className="mt-4 max-w-md text-sm leading-relaxed">
+        <p className="mt-4 max-w-md text-sm leading-relaxed text-[#1A3B7A]">
           {item.description}
         </p>
       </div>
@@ -264,7 +281,7 @@ export default function HomePage() {
 
 
       {/* 6. Teaching Methodology Overview */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-22">
+      <section className="bg-[#F4F6FF] py-16 sm:py-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
@@ -272,6 +289,7 @@ export default function HomePage() {
                 src="/images/methodology-lesson.svg"
                 alt="Teaching methodology illustration depicting score study, metronome precision, and progressive mastery"
                 aspectClass="aspect-[3/2]"
+                frameVariant="purple"
                 badge="8-Step Learning Journey"
               />
             </div>
@@ -284,19 +302,25 @@ export default function HomePage() {
               />
 
               <div className="grid gap-3 sm:grid-cols-2">
-                {METHODOLOGY_STEPS.slice(0, 6).map((item) => (
+                {METHODOLOGY_STEPS.slice(0, 6).map((item, i) => (
                   <div
                     key={item.step}
-                    className="flex items-start gap-3 rounded-2xl border border-[#C6A66B]/35 bg-[#C6A66B]/6 p-4"
+                    className={`flex items-start gap-3 rounded-2xl border bg-white p-4 ${
+                      i % 2 === 0 ? "border-[#087BFF]/30" : "border-[#922BFF]/30"
+                    }`}
                   >
-                    <span className="font-display text-lg font-bold text-[#C6A66B]">
+                    <span
+                      className={`font-display text-lg font-bold ${
+                        i % 2 === 0 ? "text-[#087BFF]" : "text-[#922BFF]"
+                      }`}
+                    >
                       {item.step}
                     </span>
                     <div>
-                      <h3 className="text-sm font-semibold text-[#C6A66B]">
+                      <h3 className="text-sm font-semibold text-[#1A3B7A]">
                         {item.title}
                       </h3>
-                      <p className="mt-0.5 text-xs text-[#C6A66B]">
+                      <p className="mt-0.5 text-xs text-[#922BFF]">
                         {item.focus}
                       </p>
                     </div>
@@ -320,12 +344,13 @@ export default function HomePage() {
       </section>
 
       {/* 7. Student Showcase Preview */}
-      <section className="border-y border-[#C6A66B]/30 bg-[#C6A66B]/8 py-16 sm:py-20">
+      <section className="border-y border-[#922BFF]/20 bg-[#F7F3FF] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Student Showcase"
               title="Performances, Studio Moments & Recitals"
+              tone="purple"
               subtitle="Explore highlights across our instruments and watch this space as verified student performances are published."
             />
             <Button href="/gallery" variant="secondary" size="md" showArrow>
@@ -334,21 +359,22 @@ export default function HomePage() {
           </RevealSection>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {showcasePreview.map((item) => (
+            {showcasePreview.map((item, idx) => (
               <div
                 key={item.id}
-                className="rounded-3xl border border-[#C6A66B]/45 bg-[#F5F1E8] p-4"
+                className="rounded-3xl border border-[#922BFF]/30 bg-white p-4"
               >
                 <AnimatedImage
                   src={item.src}
                   alt={item.alt}
                   aspectClass="aspect-[4/3]"
+                  frameVariant={idx % 2 === 0 ? "blue" : "purple"}
                   badge={item.category}
                 />
-                <h3 className="font-display mt-4 text-xl font-semibold text-[#C6A66B]">
+                <h3 className="font-display mt-4 text-xl font-semibold text-[#087BFF]">
                   {item.title}
                 </h3>
-                <p className="mt-1 text-sm text-[#C6A66B]">{item.caption}</p>
+                <p className="mt-1 text-sm text-[#1A3B7A]">{item.caption}</p>
               </div>
             ))}
           </div>
@@ -356,7 +382,7 @@ export default function HomePage() {
       </section>
 
       {/* 8. Testimonials (Approved / Transparent Placeholder Notice) */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-20">
+      <section className="bg-[#F4F6FF] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection>
             <SectionHeading
@@ -368,25 +394,27 @@ export default function HomePage() {
           </RevealSection>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {TESTIMONIALS_PLACEHOLDER.map((item) => (
+            {TESTIMONIALS_PLACEHOLDER.map((item, idx) => (
               <RevealSection
                 key={item.author}
-                className="flex flex-col justify-between rounded-3xl border border-[#C6A66B]/45 bg-[#F5F1E8] p-6"
+                className={`flex flex-col justify-between rounded-3xl border bg-white p-6 ${
+                  idx === 1 ? "border-[#922BFF]/40" : "border-[#087BFF]/35"
+                }`}
               >
                 <div>
                   <CheckCircle2
-                    className="h-6 w-6 text-[#C6A66B]"
+                    className="h-6 w-6 text-[#E000D8]"
                     aria-hidden="true"
                   />
-                  <p className="font-display mt-4 text-lg leading-relaxed italic text-[#C6A66B]">
+                  <p className="font-display mt-4 text-lg leading-relaxed italic text-[#1A3B7A]">
                     &ldquo;{item.quote}&rdquo;
                   </p>
                 </div>
-                <div className="mt-6 border-t border-[#C6A66B]/25 pt-4">
-                  <p className="text-sm font-semibold text-[#C6A66B]">
+                <div className="mt-6 border-t border-[#922BFF]/15 pt-4">
+                  <p className="text-sm font-semibold text-[#087BFF]">
                     {item.author}
                   </p>
-                  <p className="text-xs text-[#C6A66B]">{item.role}</p>
+                  <p className="text-xs text-[#922BFF]">{item.role}</p>
                 </div>
               </RevealSection>
             ))}
@@ -395,25 +423,25 @@ export default function HomePage() {
       </section>
 
       {/* 9. Final Demo CTA */}
-      <section className="border-t border-[#C6A66B]/30 bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-22">
+      <section className="border-t border-[#922BFF]/25 bg-gradient-to-r from-[#EEF3FF] via-[#F5EFFF] to-[#FCEEFF] py-16 text-[#1A3B7A] sm:py-22">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <RevealSection className="space-y-6">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#F5F1E8]/50 bg-[#F5F1E8]/15 px-4 py-1 text-xs font-semibold tracking-[0.18em] uppercase">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#E000D8]/40 bg-white px-4 py-1 text-xs font-semibold tracking-[0.18em] text-[#E000D8] uppercase">
               Begin Your Musical Journey
             </span>
-            <h2 className="font-display text-3xl font-semibold text-[#F5F1E8] sm:text-5xl">
+            <h2 className="font-display text-3xl font-semibold text-[#087BFF] sm:text-5xl">
               Ready to Hit Your First Note? <br/>Let’s Talk.
             </h2>
-            <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#F5F1E8] sm:text-lg">
+            <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#1A3B7A] sm:text-lg">
               Request a free demo class for Piano, Guitar, Drums, Keyboard, or
               Carnatic Vocal. Our team will confirm a convenient time and assess
               your ideal starting module.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-              <Button href="/free-demo" variant="inverse" size="lg" showArrow>
+              <Button href="/free-demo" variant="primary" size="lg" showArrow>
                 Book a Free Demo Class
               </Button>
-              <Button href="/contact" variant="inverse-outline" size="lg">
+              <Button href="/contact" variant="secondary" size="lg">
                 Contact Admissions
               </Button>
             </div>

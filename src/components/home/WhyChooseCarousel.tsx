@@ -57,21 +57,21 @@ export function WhyChooseCarousel() {
               duration: 0.7,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="flex min-h-[290px] w-full max-w-[560px] flex-col justify-center rounded-[2rem] border border-[#C6A66B]/50 bg-[#F5F1E8] p-8 shadow-[0_18px_50px_rgba(198,166,107,0.15)] sm:min-h-[310px] sm:p-12"
+            className="flex min-h-[290px] w-full max-w-[560px] flex-col justify-center rounded-[2rem] border border-[#922BFF]/35 bg-white p-8 shadow-[0_18px_50px_rgba(146,43,255,0.14)] sm:min-h-[310px] sm:p-12"
           >
-            <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#C6A66B]/40 bg-[#C6A66B]/10 text-[#C6A66B]">
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#E000D8]/30 bg-gradient-to-br from-[#087BFF]/12 via-[#922BFF]/12 to-[#E000D8]/12 text-[#922BFF]">
               <Icon className="h-8 w-8" />
             </div>
 
-            <span className="mt-6 text-xs font-semibold tracking-[0.2em] text-[#C6A66B]/70">
+            <span className="mt-6 text-xs font-semibold tracking-[0.2em] text-[#E000D8]">
               WHY ZUNOOO · 0{activeIndex + 1}
             </span>
 
-            <h3 className="mt-3 font-display text-2xl font-semibold text-[#C6A66B] sm:text-3xl">
+            <h3 className="mt-3 font-display text-2xl font-semibold text-[#087BFF] sm:text-3xl">
               {item.title}
             </h3>
 
-            <p className="mt-4 max-w-lg text-base leading-8 text-[#C6A66B]">
+            <p className="mt-4 max-w-lg text-base leading-8 text-[#1A3B7A]">
               {item.description}
             </p>
           </motion.article>
@@ -87,8 +87,8 @@ export function WhyChooseCarousel() {
             aria-current={activeIndex === index ? "true" : undefined}
             className={`h-2 rounded-full transition-all duration-300 ${
               activeIndex === index
-                ? "w-9 bg-[#C6A66B]"
-                : "w-2 bg-[#C6A66B]/35"
+                ? "w-9 bg-gradient-to-r from-[#087BFF] via-[#922BFF] to-[#E000D8]"
+                : "w-2 bg-[#922BFF]/30"
             }`}
           />
         ))}

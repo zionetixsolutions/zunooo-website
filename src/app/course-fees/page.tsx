@@ -9,7 +9,7 @@ import { Button } from "@/components/common/Button";
 export const metadata: Metadata = {
   title: "Course Fees",
   description:
-    "View what is included in each ZUNOOO Master Program package and request confirmed fee schedules, payment terms, and international options.",
+    "View what is included in each ZUNOOO program package and request confirmed fee schedules, payment terms, and international options.",
 };
 
 const FEE_FAQS = [
@@ -34,7 +34,7 @@ export default function CourseFeesPage() {
   return (
     <div>
       {/* Header */}
-      <section className="border-b border-[#C6A66B]/30 bg-[#F5F1E8] py-14 sm:py-20">
+      <section className="border-b border-[#922BFF]/20 bg-[#F4F6FF] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="max-w-3xl space-y-5">
             <SectionHeading
@@ -44,8 +44,8 @@ export default function CourseFeesPage() {
               subtitle="Every ZUNOOO program includes structured module instruction, guided practice materials, periodic assessments, and individual progress feedback."
             />
 
-            <div className="flex items-start gap-3 rounded-2xl border border-[#C6A66B] bg-[#C6A66B]/10 p-4 text-sm text-[#C6A66B]">
-              <Info className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
+            <div className="flex items-start gap-3 rounded-2xl border border-[#922BFF]/40 bg-white p-4 text-sm text-[#1A3B7A]">
+              <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#922BFF]" aria-hidden="true" />
               <p>
                 Approved tuition schedules, available payment methods, payment
                 frequencies, and confirmed course durations are provided directly by
@@ -60,25 +60,31 @@ export default function CourseFeesPage() {
               <RevealSection
                 key={program.slug}
                 delay={idx * 0.06}
-                className="flex flex-col justify-between rounded-3xl border border-[#C6A66B]/50 bg-[#F5F1E8] p-7"
+                className={`flex flex-col justify-between rounded-3xl border bg-white p-7 ${
+                  idx % 2 === 0 ? "border-[#087BFF]/35" : "border-[#922BFF]/35"
+                }`}
               >
                 <div>
-                  <span className="inline-block rounded-full border border-[#C6A66B]/45 bg-[#C6A66B]/10 px-3 py-1 text-xs font-semibold tracking-wider text-[#C6A66B] uppercase">
+                  <span className="inline-block rounded-full border border-[#E000D8]/35 bg-[#E000D8]/8 px-3 py-1 text-xs font-semibold tracking-wider text-[#E000D8] uppercase">
                     {program.modules.length} Modules
                   </span>
 
-                  <h2 className="font-display mt-4 text-2xl font-semibold text-[#C6A66B]">
+                  <h2
+                    className={`font-display mt-4 text-2xl font-semibold ${
+                      idx % 2 === 0 ? "text-[#087BFF]" : "text-[#922BFF]"
+                    }`}
+                  >
                     {program.name}
                   </h2>
 
-                  <p className="mt-2 rounded-xl border border-dashed border-[#C6A66B]/60 bg-[#C6A66B]/8 px-4 py-3 text-sm font-semibold text-[#C6A66B]">
+                  <p className="mt-2 rounded-xl border border-dashed border-[#922BFF]/40 bg-[#F7F3FF] px-4 py-3 text-sm font-semibold text-[#922BFF]">
                     Fee &amp; Duration: Confirmed Upon Enquiry
                   </p>
 
-                  <h3 className="mt-5 text-xs font-semibold tracking-wider text-[#C6A66B] uppercase">
+                  <h3 className="mt-5 text-xs font-semibold tracking-wider text-[#087BFF] uppercase">
                     Included in Program
                   </h3>
-                  <ul className="mt-3 space-y-2.5 text-sm text-[#C6A66B]">
+                  <ul className="mt-3 space-y-2.5 text-sm text-[#1A3B7A]">
                     {[
                       "Initial musical assessment & level placement",
                       "Structured live lessons across all modules",
@@ -88,7 +94,7 @@ export default function CourseFeesPage() {
                     ].map((inc) => (
                       <li key={inc} className="flex items-start gap-2">
                         <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#922BFF]"
                           aria-hidden="true"
                         />
                         <span>{inc}</span>
@@ -97,7 +103,7 @@ export default function CourseFeesPage() {
                   </ul>
                 </div>
 
-                <div className="mt-7 flex flex-col gap-2.5 border-t border-[#C6A66B]/25 pt-5">
+                <div className="mt-7 flex flex-col gap-2.5 border-t border-[#922BFF]/15 pt-5">
                   <Button
                     href={`/free-demo?program=${encodeURIComponent(program.shortName)}`}
                     variant="primary"
@@ -123,17 +129,17 @@ export default function CourseFeesPage() {
       </section>
 
       {/* International Students Enquiry Callout */}
-      <section className="bg-[#C6A66B] py-14 text-[#F5F1E8] sm:py-16">
+      <section className="border-b border-[#922BFF]/20 bg-[#F7F3FF] py-14 text-[#1A3B7A] sm:py-16">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
           <div className="flex items-start gap-4">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#F5F1E8]/50 bg-[#F5F1E8]/15">
-              <Globe2 className="h-6 w-6 text-[#F5F1E8]" aria-hidden="true" />
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#922BFF]/35 bg-white text-[#922BFF]">
+              <Globe2 className="h-6 w-6" aria-hidden="true" />
             </span>
             <div>
-              <h2 className="font-display text-2xl font-semibold text-[#F5F1E8] sm:text-3xl">
+              <h2 className="font-display text-2xl font-semibold text-[#922BFF] sm:text-3xl">
                 Enquiries from International Students
               </h2>
-              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#F5F1E8] sm:text-base">
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#1A3B7A] sm:text-base">
                 Learners outside India can specify their country and preferred time
                 window in our enquiry form to receive applicable fee schedules and
                 confirmed slot options.
@@ -141,14 +147,14 @@ export default function CourseFeesPage() {
             </div>
           </div>
 
-          <Button href="/free-demo" variant="inverse" size="lg" showArrow>
+          <Button href="/free-demo" variant="primary" size="lg" showArrow>
             Enquire Now
           </Button>
         </div>
       </section>
 
       {/* FAQs */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-20">
+      <section className="bg-[#F4F6FF] py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="space-y-8">
             <SectionHeading

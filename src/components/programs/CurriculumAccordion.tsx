@@ -37,7 +37,7 @@ export function CurriculumAccordion({ modules }: CurriculumAccordionProps) {
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <p className="text-sm font-medium text-[#C6A66B]">
+        <p className="text-sm font-medium text-[#1A3B7A]">
           Click any module card to explore skills and focus areas.
         </p>
         <Button onClick={toggleAll} variant="secondary" size="sm">
@@ -54,7 +54,7 @@ export function CurriculumAccordion({ modules }: CurriculumAccordionProps) {
           return (
             <div
               key={mod.number}
-              className="overflow-hidden rounded-2xl border border-[#C6A66B]/45 bg-[#F5F1E8] transition-colors duration-300 hover:border-[#C6A66B]"
+              className="overflow-hidden rounded-2xl border border-[#087BFF]/30 bg-white transition-colors duration-300 hover:border-[#922BFF]"
             >
               <button
                 id={btnId}
@@ -62,13 +62,13 @@ export function CurriculumAccordion({ modules }: CurriculumAccordionProps) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => toggleIndex(idx)}
-                className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C6A66B] sm:px-6 sm:py-5"
+                className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#922BFF] sm:px-6 sm:py-5"
               >
                 <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-4">
-                  <span className="inline-block w-fit rounded-full border border-[#C6A66B]/45 bg-[#C6A66B]/10 px-3 py-0.5 text-xs font-semibold tracking-wider text-[#C6A66B] uppercase">
+                  <span className="inline-block w-fit rounded-full border border-[#922BFF]/40 bg-[#922BFF]/10 px-3 py-0.5 text-xs font-semibold tracking-wider text-[#922BFF] uppercase">
                     {mod.number}
                   </span>
-                  <span className="font-display text-lg font-semibold text-[#C6A66B] sm:text-xl">
+                  <span className="font-display text-lg font-semibold text-[#087BFF] sm:text-xl">
                     {mod.title}
                   </span>
                 </div>
@@ -76,7 +76,7 @@ export function CurriculumAccordion({ modules }: CurriculumAccordionProps) {
                 <motion.span
                   animate={{ rotate: isOpen ? 180 : 0 }}
                   transition={{ duration: 0.25 }}
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C6A66B]/45 bg-[#C6A66B]/10 text-[#C6A66B]"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E000D8]/35 bg-[#E000D8]/8 text-[#E000D8]"
                 >
                   <ChevronDown className="h-4 w-4" aria-hidden="true" />
                 </motion.span>
@@ -94,18 +94,18 @@ export function CurriculumAccordion({ modules }: CurriculumAccordionProps) {
                     transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                     className="overflow-hidden"
                   >
-                    <div className="border-t border-[#C6A66B]/25 px-5 pt-4 pb-5 sm:px-6">
-                      <p className="text-sm leading-relaxed text-[#C6A66B] sm:text-base">
+                    <div className="border-t border-[#922BFF]/15 px-5 pt-4 pb-5 sm:px-6">
+                      <p className="text-sm leading-relaxed text-[#1A3B7A] sm:text-base">
                         {mod.summary}
                       </p>
                       <ul className="mt-4 grid gap-2 sm:grid-cols-3">
                         {mod.focusPoints.map((point) => (
                           <li
                             key={point}
-                            className="flex items-start gap-2 rounded-xl border border-[#C6A66B]/25 bg-[#C6A66B]/8 p-3 text-xs font-medium text-[#C6A66B] sm:text-sm"
+                            className="flex items-start gap-2 rounded-xl border border-[#922BFF]/20 bg-[#F7F3FF] p-3 text-xs font-medium text-[#1A3B7A] sm:text-sm"
                           >
                             <Check
-                              className="mt-0.5 h-4 w-4 shrink-0"
+                              className="mt-0.5 h-4 w-4 shrink-0 text-[#E000D8]"
                               aria-hidden="true"
                             />
                             <span>{point}</span>

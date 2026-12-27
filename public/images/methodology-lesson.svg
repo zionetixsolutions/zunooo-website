@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
-  <rect width="900" height="600" fill="#F5F1E8"/>
+  <rect width="900" height="600" fill="#F4F6FF"/>
   <!-- Conservatory arch frame -->
-  <path d="M140 540V230C140 125 225 40 330 40H570C675 40 760 125 760 230V540" stroke="#C6A66B" stroke-opacity="0.35" stroke-width="2"/>
-  <path d="M180 540V245C180 155 253 82 343 82H557C647 82 720 155 720 245V540" fill="#C6A66B" fill-opacity="0.08" stroke="#C6A66B" stroke-opacity="0.25" stroke-width="1.5"/>
+  <path d="M140 540V230C140 125 225 40 330 40H570C675 40 760 125 760 230V540" stroke="#087BFF" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M180 540V245C180 155 253 82 343 82H557C647 82 720 155 720 245V540" fill="#922BFF" fill-opacity="0.06" stroke="#922BFF" stroke-opacity="0.28" stroke-width="1.5"/>
   <!-- Music staff sweeping across -->
-  <g stroke="#C6A66B" stroke-opacity="0.35" stroke-width="1.5">
+  <g stroke="#087BFF" stroke-opacity="0.3" stroke-width="1.5">
     <path d="M60 180C220 140 380 220 540 180C680 145 780 195 840 175"/>
     <path d="M60 194C220 154 380 234 540 194C680 159 780 209 840 189"/>
     <path d="M60 208C220 168 380 248 540 208C680 173 780 223 840 203"/>
@@ -12,35 +12,35 @@
     <path d="M60 236C220 196 380 276 540 236C680 201 780 251 840 231"/>
   </g>
   <!-- Central Metronome -->
-  <path d="M385 480L418 220H482L515 480H385Z" fill="#F5F1E8" stroke="#C6A66B" stroke-width="3.5" stroke-linejoin="round"/>
-  <path d="M412 452L432 252H468L488 452H412Z" fill="#C6A66B" fill-opacity="0.16" stroke="#C6A66B" stroke-width="1.8"/>
-  <line x1="450" y1="435" x2="495" y2="235" stroke="#C6A66B" stroke-width="3.5" stroke-linecap="round"/>
-  <polygon points="473,290 489,294 485,314 469,310" fill="#C6A66B"/>
+  <path d="M385 480L418 220H482L515 480H385Z" fill="#F4F6FF" stroke="#087BFF" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M412 452L432 252H468L488 452H412Z" fill="#922BFF" fill-opacity="0.1" stroke="#922BFF" stroke-width="1.8"/>
+  <line x1="450" y1="435" x2="495" y2="235" stroke="#922BFF" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="473,290 489,294 485,314 469,310" fill="#E000D8"/>
   <!-- Left: Open Music Score / Sheet Book -->
-  <path d="M120 350C170 338 220 345 265 365V478C220 458 170 452 120 465V350Z" fill="#F5F1E8" stroke="#C6A66B" stroke-width="3"/>
-  <path d="M265 365C310 345 360 338 410 350V465C360 452 310 458 265 478V365Z" fill="#F5F1E8" stroke="#C6A66B" stroke-width="3"/>
-  <line x1="145" y1="382" x2="240" y2="392" stroke="#C6A66B" stroke-width="2" stroke-opacity="0.65"/>
-  <line x1="145" y1="402" x2="240" y2="412" stroke="#C6A66B" stroke-width="2" stroke-opacity="0.65"/>
-  <line x1="145" y1="422" x2="240" y2="432" stroke="#C6A66B" stroke-width="2" stroke-opacity="0.65"/>
-  <line x1="290" y1="392" x2="385" y2="382" stroke="#C6A66B" stroke-width="2" stroke-opacity="0.65"/>
-  <line x1="290" y1="412" x2="385" y2="402" stroke="#C6A66B" stroke-width="2" stroke-opacity="0.65"/>
-  <line x1="290" y1="432" x2="385" y2="422" stroke="#C6A66B" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M120 350C170 338 220 345 265 365V478C220 458 170 452 120 465V350Z" fill="#F4F6FF" stroke="#087BFF" stroke-width="3"/>
+  <path d="M265 365C310 345 360 338 410 350V465C360 452 310 458 265 478V365Z" fill="#F4F6FF" stroke="#922BFF" stroke-width="3"/>
+  <line x1="145" y1="382" x2="240" y2="392" stroke="#087BFF" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="145" y1="402" x2="240" y2="412" stroke="#922BFF" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="145" y1="422" x2="240" y2="432" stroke="#087BFF" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="290" y1="392" x2="385" y2="382" stroke="#087BFF" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="290" y1="412" x2="385" y2="402" stroke="#922BFF" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="290" y1="432" x2="385" y2="422" stroke="#087BFF" stroke-width="2" stroke-opacity="0.65"/>
   <!-- Right: Progress / Mastery Ladder & Tuning Fork -->
-  <rect x="575" y="290" width="185" height="190" rx="16" fill="#F5F1E8" stroke="#C6A66B" stroke-width="2.5"/>
-  <circle cx="622" cy="340" r="14" fill="#C6A66B" fill-opacity="0.22" stroke="#C6A66B" stroke-width="2"/>
-  <circle cx="622" cy="340" r="5" fill="#C6A66B"/>
-  <line x1="650" y1="340" x2="732" y2="340" stroke="#C6A66B" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="622" cy="385" r="14" fill="#C6A66B" fill-opacity="0.22" stroke="#C6A66B" stroke-width="2"/>
-  <circle cx="622" cy="385" r="5" fill="#C6A66B"/>
-  <line x1="650" y1="385" x2="720" y2="385" stroke="#C6A66B" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="622" cy="430" r="14" fill="#C6A66B" fill-opacity="0.22" stroke="#C6A66B" stroke-width="2"/>
-  <circle cx="622" cy="430" r="5" fill="#C6A66B"/>
-  <line x1="650" y1="430" x2="736" y2="430" stroke="#C6A66B" stroke-width="3" stroke-linecap="round"/>
+  <rect x="575" y="290" width="185" height="190" rx="16" fill="#F4F6FF" stroke="#922BFF" stroke-width="2.5"/>
+  <circle cx="622" cy="340" r="14" fill="#087BFF" fill-opacity="0.18" stroke="#087BFF" stroke-width="2"/>
+  <circle cx="622" cy="340" r="5" fill="#087BFF"/>
+  <line x1="650" y1="340" x2="732" y2="340" stroke="#087BFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="622" cy="385" r="14" fill="#922BFF" fill-opacity="0.18" stroke="#922BFF" stroke-width="2"/>
+  <circle cx="622" cy="385" r="5" fill="#922BFF"/>
+  <line x1="650" y1="385" x2="720" y2="385" stroke="#922BFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="622" cy="430" r="14" fill="#E000D8" fill-opacity="0.16" stroke="#E000D8" stroke-width="2"/>
+  <circle cx="622" cy="430" r="5" fill="#E000D8"/>
+  <line x1="650" y1="430" x2="736" y2="430" stroke="#087BFF" stroke-width="3" stroke-linecap="round"/>
   <!-- Floating musical notes -->
-  <circle cx="290" cy="186" r="8" fill="#C6A66B"/>
-  <line x1="297" y1="186" x2="297" y2="140" stroke="#C6A66B" stroke-width="2.5"/>
-  <circle cx="625" cy="178" r="8" fill="#C6A66B"/>
-  <line x1="632" y1="178" x2="632" y2="132" stroke="#C6A66B" stroke-width="2.5"/>
-  <path d="M632 132L665 124V168" stroke="#C6A66B" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="658" cy="170" r="8" fill="#C6A66B"/>
+  <circle cx="290" cy="186" r="8" fill="#087BFF"/>
+  <line x1="297" y1="186" x2="297" y2="140" stroke="#087BFF" stroke-width="2.5"/>
+  <circle cx="625" cy="178" r="8" fill="#922BFF"/>
+  <line x1="632" y1="178" x2="632" y2="132" stroke="#922BFF" stroke-width="2.5"/>
+  <path d="M632 132L665 124V168" stroke="#922BFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="658" cy="170" r="8" fill="#E000D8"/>
 </svg>

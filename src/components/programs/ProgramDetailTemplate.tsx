@@ -18,18 +18,18 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
       <ProgramHero program={program} />
 
       {/* 2. Who Can Join & Learning Levels */}
-      <section className="border-b border-[#C6A66B]/25 bg-[#C6A66B] py-12 text-[#F5F1E8] sm:py-14">
+      <section className="border-b border-[#922BFF]/20 bg-gradient-to-r from-[#EEF3FF] via-[#F6F0FF] to-[#FDF2FF] py-12 text-[#1A3B7A] sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="grid items-center gap-8 md:grid-cols-12">
             <div className="flex items-start gap-4 md:col-span-7">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#F5F1E8]/50 bg-[#F5F1E8]/15">
-                <Users className="h-6 w-6 text-[#F5F1E8]" aria-hidden="true" />
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#922BFF]/35 bg-white text-[#922BFF] shadow-sm">
+                <Users className="h-6 w-6" aria-hidden="true" />
               </div>
               <div className="space-y-2">
-                <h2 className="font-display text-2xl font-semibold text-[#F5F1E8] sm:text-3xl">
+                <h2 className="font-display text-2xl font-semibold text-[#922BFF] sm:text-3xl">
                   Who Can Join &amp; Learning Levels
                 </h2>
-                <p className="text-sm leading-relaxed text-[#F5F1E8] sm:text-base">
+                <p className="text-sm leading-relaxed text-[#1A3B7A] sm:text-base">
                   {program.whoCanJoin}
                 </p>
               </div>
@@ -37,10 +37,14 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
 
             <div className="flex flex-wrap gap-2.5 md:col-span-5 md:justify-end">
               {["Children", "Teenagers", "Adults", "Beginner to Advanced"].map(
-                (badge) => (
+                (badge, i) => (
                   <span
                     key={badge}
-                    className="rounded-full border border-[#F5F1E8]/60 bg-[#F5F1E8]/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-[#F5F1E8] uppercase"
+                    className={`rounded-full border bg-white px-4 py-1.5 text-xs font-semibold tracking-wider uppercase ${
+                      i % 2 === 0
+                        ? "border-[#087BFF]/45 text-[#087BFF]"
+                        : "border-[#922BFF]/45 text-[#922BFF]"
+                    }`}
                   >
                     {badge}
                   </span>
@@ -52,7 +56,7 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
       </section>
 
       {/* 3. Complete Curriculum Modules */}
-      <section id="curriculum" className="bg-[#F5F1E8] py-16 sm:py-20">
+      <section id="curriculum" className="bg-[#F4F6FF] py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="space-y-10">
             <SectionHeading
@@ -66,16 +70,16 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
       </section>
 
       {/* 4. Student Learning Outcomes & Additional Opportunities */}
-      <section className="border-y border-[#C6A66B]/30 bg-[#C6A66B]/8 py-16 sm:py-20">
+      <section className="border-y border-[#922BFF]/20 bg-[#F7F3FF] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="grid gap-8 lg:grid-cols-2">
             {/* Learning Outcomes Card */}
-            <div className="rounded-3xl border border-[#C6A66B]/45 bg-[#F5F1E8] p-6 sm:p-8">
+            <div className="rounded-3xl border border-[#087BFF]/35 bg-white p-6 sm:p-8">
               <div className="flex items-center gap-3">
-                <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#C6A66B]/40 bg-[#C6A66B]/12 text-[#C6A66B]">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#087BFF]/35 bg-[#087BFF]/10 text-[#087BFF]">
                   <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
                 </span>
-                <h2 className="font-display text-2xl font-semibold text-[#C6A66B] sm:text-3xl">
+                <h2 className="font-display text-2xl font-semibold text-[#087BFF] sm:text-3xl">
                   Student Learning Outcomes
                 </h2>
               </div>
@@ -84,10 +88,10 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
                 {program.outcomes.map((outcome) => (
                   <li
                     key={outcome}
-                    className="flex items-start gap-3 rounded-xl border border-[#C6A66B]/20 bg-[#C6A66B]/6 px-4 py-3 text-sm font-medium text-[#C6A66B] sm:text-base"
+                    className="flex items-start gap-3 rounded-xl border border-[#087BFF]/20 bg-[#F4F6FF] px-4 py-3 text-sm font-medium text-[#1A3B7A] sm:text-base"
                   >
                     <CheckCircle2
-                      className="mt-0.5 h-4 w-4 shrink-0"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[#087BFF]"
                       aria-hidden="true"
                     />
                     <span>{outcome}</span>
@@ -97,13 +101,13 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
             </div>
 
             {/* Additional Opportunities & Exam Prep */}
-            <div className="flex flex-col justify-between gap-6 rounded-3xl border border-[#C6A66B] bg-[#C6A66B] p-6 text-[#F5F1E8] sm:p-8">
+            <div className="flex flex-col justify-between gap-6 rounded-3xl border border-[#922BFF]/40 bg-white p-6 text-[#1A3B7A] sm:p-8">
               <div>
                 <div className="flex items-center gap-3">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#F5F1E8]/50 bg-[#F5F1E8]/15 text-[#F5F1E8]">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#922BFF]/35 bg-gradient-to-br from-[#922BFF]/15 to-[#E000D8]/15 text-[#922BFF]">
                     <Sparkles className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <h2 className="font-display text-2xl font-semibold text-[#F5F1E8] sm:text-3xl">
+                  <h2 className="font-display text-2xl font-semibold text-[#922BFF] sm:text-3xl">
                     Additional Opportunities
                   </h2>
                 </div>
@@ -112,10 +116,10 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
                   {program.opportunities.map((opp) => (
                     <li
                       key={opp}
-                      className="flex items-start gap-3 rounded-xl border border-[#F5F1E8]/35 bg-[#F5F1E8]/10 px-4 py-3 text-sm font-medium text-[#F5F1E8] sm:text-base"
+                      className="flex items-start gap-3 rounded-xl border border-[#922BFF]/20 bg-[#F7F3FF] px-4 py-3 text-sm font-medium text-[#1A3B7A] sm:text-base"
                     >
                       <Award
-                        className="mt-0.5 h-4 w-4 shrink-0"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#E000D8]"
                         aria-hidden="true"
                       />
                       <span>{opp}</span>
@@ -124,15 +128,15 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
                 </ul>
 
                 {program.examPrepared && program.examNote && (
-                  <div className="mt-6 rounded-2xl border border-[#F5F1E8]/45 bg-[#F5F1E8]/12 p-4 text-sm leading-relaxed text-[#F5F1E8]">
-                    <p className="font-semibold">
+                  <div className="mt-6 rounded-2xl border border-[#E000D8]/35 bg-gradient-to-r from-[#087BFF]/8 via-[#922BFF]/8 to-[#E000D8]/8 p-4 text-sm leading-relaxed text-[#1A3B7A]">
+                    <p className="font-semibold text-[#922BFF]">
                       International Examination Preparation
                     </p>
                     <p className="mt-1">{program.examNote}</p>
                     <div className="mt-3">
                       <Button
                         href="/international-exams"
-                        variant="inverse"
+                        variant="secondary"
                         size="sm"
                         showArrow
                       >
@@ -143,10 +147,10 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
                 )}
               </div>
 
-              <div className="border-t border-[#F5F1E8]/30 pt-5">
+              <div className="border-t border-[#922BFF]/20 pt-5">
                 <Button
                   href="/teaching-methodology"
-                  variant="inverse-outline"
+                  variant="primary"
                   size="md"
                   showArrow
                 >
@@ -159,40 +163,41 @@ export function ProgramDetailTemplate({ program }: ProgramDetailTemplateProps) {
       </section>
 
       {/* 5. Program-Specific FAQs */}
-      <section className="bg-[#F5F1E8] py-16 sm:py-20">
+      <section className="bg-[#F4F6FF] py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="space-y-8">
             <SectionHeading
               eyebrow="Frequently Asked Questions"
               title={`${program.shortName} Program FAQs`}
+              tone="purple"
               align="center"
             />
-            <FAQAccordion items={program.faqs} />
+            <FAQAccordion items={program.faqs} tone="purple" />
           </RevealSection>
         </div>
       </section>
 
       {/* 6. Final Free Demo CTA */}
-      <section className="border-t border-[#C6A66B]/30 bg-[#C6A66B] py-16 text-[#F5F1E8] sm:py-20">
+      <section className="border-t border-[#922BFF]/25 bg-gradient-to-r from-[#EEF3FF] via-[#F5EFFF] to-[#FCEEFF] py-16 text-[#1A3B7A] sm:py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <RevealSection className="space-y-6">
-            <h2 className="font-display text-3xl font-semibold text-[#F5F1E8] sm:text-4xl">
+            <h2 className="font-display text-3xl font-semibold text-[#087BFF] sm:text-4xl">
               Experience the {program.name} in a Free Demo Class
             </h2>
-            <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#F5F1E8] sm:text-lg">
+            <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#1A3B7A] sm:text-lg">
               Meet an instructor, check your current musical level, and receive an
               individualized learning recommendation with zero commitment.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <Button
                 href={`/free-demo?program=${encodeURIComponent(program.shortName)}`}
-                variant="inverse"
+                variant="primary"
                 size="lg"
                 showArrow
               >
                 Book a Free Demo Class
               </Button>
-              <Button href="/programs" variant="inverse-outline" size="lg">
+              <Button href="/programs" variant="secondary" size="lg">
                 Compare All Programs
               </Button>
             </div>
