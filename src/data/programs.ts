@@ -41,7 +41,7 @@ export const PROGRAMS: ProgramData[] = [
       "The Piano Program guides learners from foundational posture and key familiarity through confident musicianship. Students build fluent sight-reading, theoretical understanding, and expressive stage command at an individualized pace.",
     whoCanJoin:
       "Designed for children, teenagers, and adults across beginner, intermediate, and advancing levels. Learning pathways are tailored after an initial assessment.",
-    image: "/images/program-piano.jpg",
+    image: "/images/program-piano.webp",
     imageAlt:
       "Pianist hands playing a polished grand piano bathed in warm golden light",
     examPrepared: true,
@@ -167,7 +167,7 @@ export const PROGRAMS: ProgramData[] = [
       "The Guitar Program takes learners systematically from foundational fretwork and clean chord transitions to expressive lead playing and full-song performance across genres.",
     whoCanJoin:
       "Open to children, teenagers, and adults — whether picking up a guitar for the first time or refining intermediate technique and theory.",
-    image: "/images/program-guitar.jpg",
+    image: "/images/program-guitar.webp",
     imageAlt:
       "Handcrafted classical acoustic guitar in warm golden studio light",
     examPrepared: true,
@@ -545,7 +545,7 @@ export const PROGRAMS: ProgramData[] = [
       "Grounded in traditional South Indian classical pedagogy, the Carnatic Vocal Program nurtures pure Shruti alignment, swara precision, rhythmic Tala command, and soulful expressive rendering of classical compositions.",
     whoCanJoin:
       "Open to children, teenagers, and adults with a sincere interest in South Indian classical vocal music — from complete beginners to advancing vocalists.",
-    image: "/images/program-carnatic-vocal.jpg",
+    image: "/images/program-carnatic-vocal.webp",
     imageAlt:
       "Handcrafted wooden Carnatic tanpura beside a glowing brass lamp against an ivory wall",
     examPrepared: false,
