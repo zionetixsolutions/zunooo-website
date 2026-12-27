@@ -18,8 +18,8 @@ export function HomeHero() {
           muted
           loop
           playsInline
-          preload="metadata"
-          poster="/images/hero-conservatory.jpg"
+          preload="none"
+          poster="/images/hero-conservatory.webp"
           className="absolute inset-0 -z-20 h-full w-full object-cover"
           aria-hidden="true"
         >
@@ -32,7 +32,7 @@ export function HomeHero() {
         <div
           className="absolute inset-0 -z-20 bg-cover bg-center"
           style={{
-            backgroundImage: "url('/images/hero-conservatory.jpg')",
+            backgroundImage: "url('/images/hero-conservatory.webp')",
           }}
         />
       )}
