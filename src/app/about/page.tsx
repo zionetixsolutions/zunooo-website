@@ -43,7 +43,7 @@ export default function AboutPage() {
 
           <div className="lg:col-span-6">
             <AnimatedImage
-              src="/images/hero-conservatory.jpg"
+              src="/images/hero-conservatory.webp"
               alt="ZUNOOO sunlit conservatory music space with piano and acoustic guitar"
               aspectClass="aspect-[4/3]"
               ambient

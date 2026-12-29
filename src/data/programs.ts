@@ -419,7 +419,7 @@ export const PROGRAMS: ProgramData[] = [
       "The Keyboard Program empowers learners to read music, harmonize melodies, and harness modern electronic keyboard voices, styles, and rhythm accompaniment for dynamic solo performances.",
     whoCanJoin:
       "Ideal for children, teens, and adult learners seeking an approachable, creative, and structured modern instrument pathway.",
-    image: "/images/program-keyboard.jpg",
+    image: "/images/program-keyboard.webp",
     imageAlt:
       "Modern weighted stage keyboard in a warm golden-lit music studio",
     examPrepared: false,

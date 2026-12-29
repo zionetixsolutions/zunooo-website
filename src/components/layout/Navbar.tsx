@@ -88,7 +88,7 @@ export function Navbar() {
           : "border-[#087BFF]/25 bg-[#F4F6FF]"
           }`}
           >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7x2 items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
           {/* ZUNOOO Logo Left */}
 <Link
   href="/"
@@ -99,7 +99,7 @@ export function Navbar() {
       prefersReduced ? undefined : { rotate: [-4, 4, 0], scale: 1.06 }
     }
     transition={{ duration: 0.4 }}
-    className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-[#922BFF]/40 sm:h-16 sm:w-16"
+    className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full ring-2 ring-[#922BFF]/40 sm:h-10 sm:w-10"
   >
     <Image
       src="/logo/logo.webp"
@@ -116,7 +116,7 @@ export function Navbar() {
       ZUNOOO
     </span>
     <span className="text-[10px] font-medium tracking-[0.22em] text-[#922BFF] uppercase">
-      Music Academy
+      Institute of Music & Audio Technology
     </span>
   </div>
 </Link>
