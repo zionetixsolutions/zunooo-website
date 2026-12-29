@@ -114,7 +114,7 @@ export function Footer() {
               <li className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#922BFF]" aria-hidden="true" />
                 <span>
-                  +91 80085 39257
+                  +91 91334 35168
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
