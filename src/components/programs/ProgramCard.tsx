@@ -64,6 +64,7 @@ export function ProgramCard({ program, index = 0 }: ProgramCardProps) {
       <div className="mt-6 border-t border-[#922BFF]/15 pt-4">
         <Button
           href={`/programs/${program.slug}`}
+          aria-label={`Explore ${program.name} program`}
           variant="primary"
           size="md"
           showArrow

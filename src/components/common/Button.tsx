@@ -20,6 +20,7 @@ export type ButtonSize = "sm" | "md" | "lg";
 
 interface BaseButtonProps {
   children: ReactNode;
+  "aria-label"?: string;
   variant?: ButtonVariant;
   size?: ButtonSize;
   showArrow?: boolean;
@@ -155,9 +156,14 @@ export function Button(props: ButtonProps) {
   if ("href" in props && props.href) {
     return (
       <motion.div className="inline-block" {...motionProps}>
-        <Link href={props.href} onClick={props.onClick} className={sharedClasses}>
-          {innerContent}
-        </Link>
+       <Link
+  href={props.href}
+  onClick={props.onClick}
+  aria-label={props["aria-label"]}
+  className={sharedClasses}
+>
+  {innerContent}
+</Link>
       </motion.div>
     );
   }
@@ -168,6 +174,7 @@ export function Button(props: ButtonProps) {
       onClick={props.onClick}
       disabled={isDisabled}
       className={sharedClasses}
+      aria-label={props["aria-label"]}
       {...motionProps}
     >
       {innerContent}

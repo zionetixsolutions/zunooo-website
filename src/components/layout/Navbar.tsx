@@ -102,7 +102,7 @@ export function Navbar() {
     className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full ring-2 ring-[#922BFF]/40 sm:h-10 sm:w-10"
   >
     <Image
-      src="/logo/logo.webp"
+      src="/logo/logo-optimized.webp"
       alt="ZUNOOO Music Academy"
       fill
       priority
