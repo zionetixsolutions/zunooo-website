@@ -286,7 +286,7 @@ export default function HomePage() {
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <AnimatedImage
-                src="/images/methodology-lesson.svg"
+                src="/images/assessment.webp"
                 alt="Teaching methodology illustration depicting score study, metronome precision, and progressive mastery"
                 aspectClass="aspect-[3/2]"
                 frameVariant="purple"

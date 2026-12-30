@@ -34,7 +34,7 @@ export default function TeachingMethodologyPage() {
 
           <div className="lg:col-span-6">
             <AnimatedImage
-              src="/images/methodology-lesson.svg"
+              src="/images/assessment.webp"
               alt="Teaching methodology illustration featuring sheet music, metronome, and learning milestones"
               aspectClass="aspect-[3/2]"
               ambient

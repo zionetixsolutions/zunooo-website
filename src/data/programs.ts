@@ -293,7 +293,7 @@ export const PROGRAMS: ProgramData[] = [
       "The Drums Program develops rock-solid internal timing, balanced stick control, and four-limb coordination so learners can anchor contemporary styles and graded exam pieces with confidence.",
     whoCanJoin:
       "Suitable for children, teenagers, and adults — from first-time rhythm learners starting on a practice pad to advancing kit players.",
-    image: "/images/program-drums.svg",
+    image: "/images/drums1.webp",
     imageAlt: "Acoustic drum kit illustration in Royal Blue and Violet editorial linework",
     examPrepared: true,
     examNote:
@@ -545,7 +545,7 @@ export const PROGRAMS: ProgramData[] = [
       "Grounded in traditional South Indian classical pedagogy, the Carnatic Vocal Program nurtures pure Shruti alignment, swara precision, rhythmic Tala command, and soulful expressive rendering of classical compositions.",
     whoCanJoin:
       "Open to children, teenagers, and adults with a sincere interest in South Indian classical vocal music — from complete beginners to advancing vocalists.",
-    image: "/images/program-carnatic-vocal.webp",
+    image: "/images/vocal1.webp",
     imageAlt:
       "Handcrafted wooden Carnatic tanpura beside a glowing brass lamp against an ivory wall",
     examPrepared: false,
